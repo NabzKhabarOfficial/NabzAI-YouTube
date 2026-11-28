@@ -528,6 +528,16 @@
       },
       "status": "succeeded"
     },
+    "6fbae63d970b5d38d6a51b2a3e6b8b92de8297a4e71167ed994bd33dcb2e55bf": {
+      "external_id": "6b0b57aac2c05b6cf4a989eb",
+      "metadata": {
+        "due": "2026-12-02T21:25:00+03:30",
+        "kind": "reel",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/03_2026-12-02_2125_texarkana-moonlight-murders.mp4?v=3"
+      },
+      "status": "succeeded"
+    },
     "729950e35128893cd650c3158f1af188bf772487aedd1f80656f45ef1514b193": {
       "external_id": "6ae5b5da1891472093c4c081",
       "metadata": {
@@ -847,6 +857,16 @@
         "kind": "reel",
         "provider": "buffer",
         "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/03_2026-11-11_2130_shroud-of-turin.mp4?v=3"
+      },
+      "status": "succeeded"
+    },
+    "aba0f0b6f50f16f9f80af33de7d878160335123a2b06fde9fec3fc02750ad548": {
+      "external_id": "6b0b57a95d4376bde3e39da2",
+      "metadata": {
+        "due": "2026-12-01T21:34:00+03:30",
+        "kind": "reel",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/02_2026-12-01_2134_cleveland-torso-murders.mp4?v=3"
       },
       "status": "succeeded"
     },
