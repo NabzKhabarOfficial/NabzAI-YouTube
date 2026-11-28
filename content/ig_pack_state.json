@@ -1606,10 +1606,93 @@
           ],
           "audio_v": 3,
           "at": "2026-11-23T00:57+03:30"
+        },
+        "cleveland-torso-murders": {
+          "voice": "gemini:gemini-3.8-flash-tts:Algenib",
+          "duration": 38.1,
+          "check_words": [
+            "اجساد",
+            "قطعی",
+            "نمی‌کند"
+          ],
+          "audio_v": 3,
+          "at": "2026-11-29T01:46+03:30"
+        },
+        "texarkana-moonlight-murders": {
+          "voice": "gemini:gemini-3.8-flash-tts:Algenib",
+          "duration": 40.27,
+          "check_words": [
+            "انداخت",
+            "سال",
+            "زوج‌ها",
+            "تگزاس",
+            "هدف",
+            "گرفتند",
+            "نیامد",
+            "متناقض",
+            "شبح"
+          ],
+          "audio_v": 3,
+          "at": "2026-11-29T01:50+03:30"
+        },
+        "bible-john": {
+          "voice": "gemini:gemini-3.8-flash-tts:Algenib",
+          "duration": 39.17,
+          "check_words": [
+            "رفتند",
+            "آوردند",
+            "نقل",
+            "حافظهٔ",
+            "پرونده‌ها",
+            "قطعی",
+            "است",
+            "قطعی"
+          ],
+          "audio_v": 3,
+          "at": "2026-11-29T01:53+03:30"
+        },
+        "monster-of-florence": {
+          "voice": "gemini:gemini-3.8-flash-tts:Algenib",
+          "duration": 38.5,
+          "check_words": [
+            "دهه",
+            "زوج‌ها",
+            "هدف",
+            "اسلحه‌ای",
+            "محکومیت",
+            "لغو"
+          ],
+          "audio_v": 3,
+          "at": "2026-11-29T01:57+03:30"
+        },
+        "julia-wallace-murder": {
+          "voice": "gemini:gemini-3.8-flash-tts:Algenib",
+          "duration": 31.17,
+          "check_words": [
+            "شرقی",
+            "یافت",
+            "لغو",
+            "معمایی"
+          ],
+          "audio_v": 3,
+          "at": "2026-11-29T02:01+03:30"
+        },
+        "greenbrier-ghost": {
+          "voice": "gemini:gemini-3.8-flash-tts:Algenib",
+          "duration": 35.57,
+          "check_words": [
+            "ادعایی",
+            "شرح",
+            "نقض",
+            "پرونده"
+          ],
+          "audio_v": 3,
+          "at": "2026-11-29T02:05+03:30"
         }
       },
-      "done": false,
-      "planned_at": "2026-11-23T00:54+03:30"
+      "done": true,
+      "planned_at": "2026-11-23T00:54+03:30",
+      "zip": "https://github.com/NabzKhabarOfficial/NabzAI-YouTube/releases/tag/week-2026-11-30"
     }
   },
   "carousels": {
