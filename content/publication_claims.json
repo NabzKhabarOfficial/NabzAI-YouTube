@@ -290,6 +290,16 @@
       },
       "status": "succeeded"
     },
+    "3b1951dcd02bbd1450831210dc73c0f0786e9b132047fee1309b12464dcec12d": {
+      "external_id": "6b0bf127ddde5ee10f12b865",
+      "metadata": {
+        "due": "2026-12-01T21:49:00+03:30",
+        "kind": "story",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/02_2026-12-01_2134_cleveland-torso-murders_story.mp4?v=2"
+      },
+      "status": "succeeded"
+    },
     "3cdc650c8657d02c58093f67788550bd33cb7dc1feee8a89d454fbda74141991": {
       "external_id": "6ae8acfff1669be3eabd33c5",
       "metadata": {
@@ -1154,6 +1164,16 @@
         "kind": "story",
         "provider": "buffer",
         "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/01_2026-11-09_2133_patterson-gimlin_story.mp4?v=2"
+      },
+      "status": "succeeded"
+    },
+    "d54b23100f71b32c05f34b97f56212bd351f6156079c9fb0fafa400b77366621": {
+      "external_id": "6b0bf1277efd61abd3238895",
+      "metadata": {
+        "due": "2026-12-02T21:40:00+03:30",
+        "kind": "story",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/03_2026-12-02_2125_texarkana-moonlight-murders_story.mp4?v=2"
       },
       "status": "succeeded"
     },
