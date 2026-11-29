@@ -1207,6 +1207,16 @@
       },
       "status": "succeeded"
     },
+    "df3ce76b9d0fd2ee3c64c522908921b17e763b3ebc28404f791e534444eff64e": {
+      "external_id": "1Q7qB1BaCoc",
+      "metadata": {
+        "provider": "youtube",
+        "publish_at": "2026-11-29T19:00:00.000Z",
+        "story_id": "yuba-county-five",
+        "video_sha256_24": "ca84a876433c1f51b6f9561d"
+      },
+      "status": "succeeded"
+    },
     "e04104ef311e3f5eca4a663f4a846d82fd89024fb44e8ccb6338b2906a70ced3": {
       "external_id": "6adf7306be236a10f9e0c2fe",
       "metadata": {

@@ -1,12 +1,12 @@
 {
-  "duration_seconds": 33.13,
+  "duration_seconds": 29.37,
   "resolution": "1080x1920",
   "video_codec": "h264",
   "audio_codec": "aac",
-  "file_mb": 12.56,
+  "file_mb": 13.87,
   "audio": {
-    "mean_volume": -18.0,
-    "max_volume": -0.4
+    "mean_volume": -18.1,
+    "max_volume": -0.3
   },
   "image_sources": [
     "hfspace",
@@ -17,6 +17,6 @@
     "hfspace"
   ],
   "quality_passed": true,
-  "story_id": "brian-shaffer",
+  "story_id": "yuba-county-five",
   "story_bank": ""
 }
