@@ -1,22 +1,22 @@
 {
-  "duration_seconds": 29.37,
+  "duration_seconds": 41.4,
   "resolution": "1080x1920",
   "video_codec": "h264",
   "audio_codec": "aac",
-  "file_mb": 13.87,
+  "file_mb": 17.67,
   "audio": {
     "mean_volume": -18.1,
     "max_volume": -0.3
   },
   "image_sources": [
-    "hfspace",
-    "hfspace",
-    "hfspace",
-    "hfspace",
-    "hfspace",
-    "hfspace"
+    "cloudflare",
+    "cloudflare",
+    "horde",
+    "cloudflare",
+    "cloudflare",
+    "cloudflare"
   ],
   "quality_passed": true,
-  "story_id": "yuba-county-five",
+  "story_id": "lars-mittank",
   "story_bank": ""
 }

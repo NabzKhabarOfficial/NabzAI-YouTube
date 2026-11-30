@@ -1010,6 +1010,16 @@
       },
       "status": "succeeded"
     },
+    "bb659839e91934a2a6fec9f83b09739f30655340a3008f97983b0c49ca2a5a13": {
+      "external_id": "O-ImhdtJuMQ",
+      "metadata": {
+        "provider": "youtube",
+        "publish_at": "2026-11-30T19:00:00.000Z",
+        "story_id": "lars-mittank",
+        "video_sha256_24": "7fa09a24124137f02a812069"
+      },
+      "status": "succeeded"
+    },
     "bb6f40da09b0e7209977359bf074b80ff8774701c0b37ddc372fb489471e204d": {
       "external_id": "6afe438a4cace847b385652a",
       "metadata": {
