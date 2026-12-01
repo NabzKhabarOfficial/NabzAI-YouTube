@@ -428,6 +428,16 @@
       },
       "status": "succeeded"
     },
+    "576c5b86a8b2300252576e2518f3a9c16ba8bf956e9886c9ce4abfc9c9b3b018": {
+      "external_id": "uWeSYiFEWDA",
+      "metadata": {
+        "provider": "youtube",
+        "publish_at": "2026-12-01T19:00:00.000Z",
+        "story_id": "uss-cyclops",
+        "video_sha256_24": "9efee964a52ad3fa0c490e98"
+      },
+      "status": "succeeded"
+    },
     "57af63a3cd915c88657f98f1db90a084201e9e0e02cd5a86b4a6850c21ad12a7": {
       "external_id": "Xugk2EtDMpw",
       "metadata": {

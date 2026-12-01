@@ -1,22 +1,22 @@
 {
-  "duration_seconds": 41.4,
+  "duration_seconds": 34.0,
   "resolution": "1080x1920",
   "video_codec": "h264",
   "audio_codec": "aac",
-  "file_mb": 17.67,
+  "file_mb": 11.63,
   "audio": {
-    "mean_volume": -18.1,
-    "max_volume": -0.3
+    "mean_volume": -18.0,
+    "max_volume": -0.5
   },
   "image_sources": [
-    "cloudflare",
-    "cloudflare",
-    "horde",
-    "cloudflare",
-    "cloudflare",
-    "cloudflare"
+    "hfspace",
+    "hfspace",
+    "hfspace",
+    "hfspace",
+    "hfspace",
+    "hfspace"
   ],
   "quality_passed": true,
-  "story_id": "lars-mittank",
+  "story_id": "uss-cyclops",
   "story_bank": ""
 }
