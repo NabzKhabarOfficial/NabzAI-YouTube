@@ -418,6 +418,16 @@
       },
       "status": "succeeded"
     },
+    "57156f84f6cea82915cc6ffe4c58ddfd35f3fba5528baeef902ec6a5b985fcb6": {
+      "external_id": "6b0e628948bc0a8b6ee52eb9",
+      "metadata": {
+        "due": "2026-12-05T21:31:00+03:30",
+        "kind": "reel",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/06_2026-12-05_2131_julia-wallace-murder.mp4?v=3"
+      },
+      "status": "succeeded"
+    },
     "5765e175bd619963a3ebc5aa11c70006868f622d2fa7fffece5dfc4cca79a244": {
       "external_id": "oTlC-uE2WQQ",
       "metadata": {
@@ -495,6 +505,16 @@
         "kind": "story",
         "provider": "buffer",
         "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/06_2026-10-28_1900_max-headroom-hijack_story.mp4?v=2"
+      },
+      "status": "succeeded"
+    },
+    "64b331b1af351cd35f5a0945b0972d4a569f2ddd0146f1e05a7a0a4737f8034c": {
+      "external_id": "6b0e628a48bc0a8b6ee5305a",
+      "metadata": {
+        "due": "2026-12-06T21:30:00+03:30",
+        "kind": "reel",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/07_2026-12-06_2130_greenbrier-ghost.mp4?v=3"
       },
       "status": "succeeded"
     },
