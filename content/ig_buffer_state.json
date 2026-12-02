@@ -12,8 +12,6 @@
   "fail_streak": 0,
   "films_page": "9e43fe38f018",
   "hosted": [
-    "02_2026-12-01_2134_cleveland-torso-murders",
-    "02_2026-12-01_2134_cleveland-torso-murders_story",
     "03_2026-12-02_2125_texarkana-moonlight-murders",
     "03_2026-12-02_2125_texarkana-moonlight-murders_story",
     "04_2026-12-03_2128_bible-john",
@@ -21,7 +19,9 @@
     "05_2026-12-04_2127_monster-of-florence",
     "05_2026-12-04_2127_monster-of-florence_story",
     "06_2026-12-05_2131_julia-wallace-murder",
-    "07_2026-12-06_2130_greenbrier-ghost"
+    "06_2026-12-05_2131_julia-wallace-murder_story",
+    "07_2026-12-06_2130_greenbrier-ghost",
+    "07_2026-12-06_2130_greenbrier-ghost_story"
   ],
   "last_fail": "01_2026-11-02_1329_roanoke-colony: RuntimeError: Buffer queue state is unknown; provider reconciliation required before any mutation",
   "org_id": "6aca87101f8562f188533a3e",
@@ -331,7 +331,7 @@
       "due": "2026-12-01T21:34:00+03:30",
       "kind": "reel",
       "post_id": "6b0b57a95d4376bde3e39da2",
-      "status": "scheduled",
+      "status": "sent",
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/02_2026-12-01_2134_cleveland-torso-murders.mp4?v=3"
     },
     "02_2026-12-01_2134_cleveland-torso-murders_story": {
@@ -341,7 +341,7 @@
       "due": "2026-12-01T21:49:00+03:30",
       "kind": "story",
       "post_id": "6b0bf127ddde5ee10f12b865",
-      "status": "scheduled",
+      "status": "sent",
       "story_v": 2,
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/02_2026-12-01_2134_cleveland-torso-murders_story.mp4?v=2"
     },
@@ -886,6 +886,17 @@
       "status": "scheduled",
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/06_2026-12-05_2131_julia-wallace-murder.mp4?v=3"
     },
+    "06_2026-12-05_2131_julia-wallace-murder_story": {
+      "at": "2026-12-02T13:00+03:30",
+      "audio_v": 1,
+      "cap": "da39a3ee5e6b",
+      "due": "2026-12-05T21:46:00+03:30",
+      "kind": "story",
+      "post_id": "6b0fe5bd0a296cf1966c4235",
+      "status": "scheduled",
+      "story_v": 2,
+      "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/06_2026-12-05_2131_julia-wallace-murder_story.mp4?v=2"
+    },
     "07_2026-10-15_1359_amelia-earhart": {
       "at": "2026-10-13T13:54+03:30",
       "audio_v": 3,
@@ -977,6 +988,17 @@
       "post_id": "6b0e628a48bc0a8b6ee5305a",
       "status": "scheduled",
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/07_2026-12-06_2130_greenbrier-ghost.mp4?v=3"
+    },
+    "07_2026-12-06_2130_greenbrier-ghost_story": {
+      "at": "2026-12-02T13:00+03:30",
+      "audio_v": 1,
+      "cap": "da39a3ee5e6b",
+      "due": "2026-12-06T21:45:00+03:30",
+      "kind": "story",
+      "post_id": "6b0fe5be0ce02d2e29680b55",
+      "status": "scheduled",
+      "story_v": 2,
+      "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/07_2026-12-06_2130_greenbrier-ghost_story.mp4?v=2"
     },
     "08_2026-10-15_2233_kaz-ii": {
       "at": "2026-10-13T19:31+03:30",

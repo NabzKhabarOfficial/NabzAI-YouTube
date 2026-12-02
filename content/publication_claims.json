@@ -719,6 +719,16 @@
       },
       "status": "succeeded"
     },
+    "84bd364f72789493712dc2a49528171fd49f2f0887959819695a59db17cece60": {
+      "external_id": "6b0fe5be0ce02d2e29680b55",
+      "metadata": {
+        "due": "2026-12-06T21:45:00+03:30",
+        "kind": "story",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/07_2026-12-06_2130_greenbrier-ghost_story.mp4?v=2"
+      },
+      "status": "succeeded"
+    },
     "85bd23183695df8668f827b8ea5dacb01d15cf1dfc5cbce2573ac67c811c95aa": {
       "external_id": "6ae60a3cabbfa4c0cc1daaa5",
       "metadata": {
@@ -1077,6 +1087,16 @@
         "kind": "story",
         "provider": "buffer",
         "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/11_2026-10-30_2213_mary-celeste_story.mp4?v=2"
+      },
+      "status": "succeeded"
+    },
+    "bf53f8e12604b97ba2856010a264586df92a434290578ab9f096c8998736b6ce": {
+      "external_id": "6b0fe5bd0a296cf1966c4235",
+      "metadata": {
+        "due": "2026-12-05T21:46:00+03:30",
+        "kind": "story",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/06_2026-12-05_2131_julia-wallace-murder_story.mp4?v=2"
       },
       "status": "succeeded"
     },
