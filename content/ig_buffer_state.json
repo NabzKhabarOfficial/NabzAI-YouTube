@@ -12,8 +12,8 @@
   "fail_streak": 0,
   "films_page": "9e43fe38f018",
   "hosted": [
-    "03_2026-12-02_2125_texarkana-moonlight-murders",
-    "03_2026-12-02_2125_texarkana-moonlight-murders_story",
+    "01_2026-12-07_2125_spring-heeled-jack",
+    "02_2026-12-08_2127_beast-of-gevaudan",
     "04_2026-12-03_2128_bible-john",
     "04_2026-12-03_2128_bible-john_story",
     "05_2026-12-04_2127_monster-of-florence",
@@ -190,6 +190,16 @@
       "story_v": 2,
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/01_2026-11-30_2130_keddie-cabin-murders_story.mp4?v=2"
     },
+    "01_2026-12-07_2125_spring-heeled-jack": {
+      "at": "2026-12-03T13:01+03:30",
+      "audio_v": 3,
+      "cap": "f69de711d6f5",
+      "due": "2026-12-07T21:25:00+03:30",
+      "kind": "reel",
+      "post_id": "6b113751aca4f99f4ed55707",
+      "status": "scheduled",
+      "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/01_2026-12-07_2125_spring-heeled-jack.mp4?v=3"
+    },
     "02_2026-10-12_2049_flight-19": {
       "at": "2026-10-10T23:22+03:30",
       "cap": "58d64045b536",
@@ -345,6 +355,16 @@
       "story_v": 2,
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/02_2026-12-01_2134_cleveland-torso-murders_story.mp4?v=2"
     },
+    "02_2026-12-08_2127_beast-of-gevaudan": {
+      "at": "2026-12-03T13:01+03:30",
+      "audio_v": 3,
+      "cap": "de1494848284",
+      "due": "2026-12-08T21:27:00+03:30",
+      "kind": "reel",
+      "post_id": "6b1137527523b604be76fc8f",
+      "status": "scheduled",
+      "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/02_2026-12-08_2127_beast-of-gevaudan.mp4?v=3"
+    },
     "03_2026-10-13_1353_mh370": {
       "at": "2026-10-12T16:23+03:30",
       "audio_v": 3,
@@ -465,7 +485,7 @@
       "due": "2026-12-02T21:25:00+03:30",
       "kind": "reel",
       "post_id": "6b0b57aac2c05b6cf4a989eb",
-      "status": "scheduled",
+      "status": "sent",
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/03_2026-12-02_2125_texarkana-moonlight-murders.mp4?v=3"
     },
     "03_2026-12-02_2125_texarkana-moonlight-murders_story": {
@@ -475,7 +495,7 @@
       "due": "2026-12-02T21:40:00+03:30",
       "kind": "story",
       "post_id": "6b0bf1277efd61abd3238895",
-      "status": "scheduled",
+      "status": "sent",
       "story_v": 2,
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/03_2026-12-02_2125_texarkana-moonlight-murders_story.mp4?v=2"
     },

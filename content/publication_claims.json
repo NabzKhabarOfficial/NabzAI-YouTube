@@ -123,6 +123,16 @@
       },
       "status": "succeeded"
     },
+    "1ac24b3929e94abce56fa5f512d588a26ae0e61506e6be0b779ceff037ba4bc5": {
+      "external_id": "6b1137527523b604be76fc8f",
+      "metadata": {
+        "due": "2026-12-08T21:27:00+03:30",
+        "kind": "reel",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/02_2026-12-08_2127_beast-of-gevaudan.mp4?v=3"
+      },
+      "status": "succeeded"
+    },
     "1c0ef9b54d4cb242d4d43aed9361901e76024c17aebd63380752e2a7a195ce62": {
       "external_id": "6ae858fc43b939472a7bb0aa",
       "metadata": {
@@ -177,6 +187,16 @@
         ],
         "kind": "carousel",
         "provider": "buffer"
+      },
+      "status": "succeeded"
+    },
+    "25374a53c7b0582fbd51923366d884eea024ac1143e2f92c26144ac6ffca3257": {
+      "external_id": "6b113751aca4f99f4ed55707",
+      "metadata": {
+        "due": "2026-12-07T21:25:00+03:30",
+        "kind": "reel",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/01_2026-12-07_2125_spring-heeled-jack.mp4?v=3"
       },
       "status": "succeeded"
     },
