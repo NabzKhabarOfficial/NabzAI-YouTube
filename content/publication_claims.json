@@ -340,6 +340,16 @@
       },
       "status": "succeeded"
     },
+    "3bf1bab4a3ef6a82f05fef6558cb88d28281960a0c47099c10aa043c7d64b754": {
+      "external_id": "6b1288dc64a134a793988d74",
+      "metadata": {
+        "due": "2026-12-07T21:40:00+03:30",
+        "kind": "story",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/01_2026-12-07_2125_spring-heeled-jack_story.mp4?v=2"
+      },
+      "status": "succeeded"
+    },
     "3cdc650c8657d02c58093f67788550bd33cb7dc1feee8a89d454fbda74141991": {
       "external_id": "6ae8acfff1669be3eabd33c5",
       "metadata": {
@@ -1324,6 +1334,16 @@
         "kind": "reel",
         "provider": "buffer",
         "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/09_2026-11-06_0956_lars-mittank.mp4?v=3"
+      },
+      "status": "succeeded"
+    },
+    "dcccfe72094760febe0c918b6f2f7560d5543245742795f2307871579b00558c": {
+      "external_id": "6b1288dc64a134a793988dd6",
+      "metadata": {
+        "due": "2026-12-08T21:42:00+03:30",
+        "kind": "story",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/02_2026-12-08_2127_beast-of-gevaudan_story.mp4?v=2"
       },
       "status": "succeeded"
     },
