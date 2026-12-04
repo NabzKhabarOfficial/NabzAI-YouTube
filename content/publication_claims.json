@@ -163,6 +163,16 @@
       },
       "status": "succeeded"
     },
+    "1e88b72da05df1993cf642249412dde13d14296b3c64e675fea30e4a1002c2d9": {
+      "external_id": "6b1341f7a9e9f3efc0dbf38e",
+      "metadata": {
+        "due": "2026-12-10T21:32:00+03:30",
+        "kind": "reel",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/04_2026-12-10_2132_mad-gasser-of-mattoon.mp4?v=3"
+      },
+      "status": "succeeded"
+    },
     "1ea7d579c5e1e8c5f33e08425fc7c8204d379c70fb6dff274366f70345090819": {
       "external_id": "DUVhfoVlePQ",
       "metadata": {
@@ -840,6 +850,16 @@
         "publish_at": "2026-10-26T19:00:00.000Z",
         "story_id": "ss-baychimo",
         "video_sha256_24": "e81cda3a70e8d30d92083995"
+      },
+      "status": "succeeded"
+    },
+    "8eac15978021bc9232773f79b5fdabe0ccc972050a8e5bf8b68f3c2d84302cb1": {
+      "external_id": "6b1341f6440ea314293ad2f7",
+      "metadata": {
+        "due": "2026-12-09T21:27:00+03:30",
+        "kind": "reel",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/03_2026-12-09_2127_jersey-devil.mp4?v=3"
       },
       "status": "succeeded"
     },
