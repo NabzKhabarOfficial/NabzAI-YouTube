@@ -880,6 +880,16 @@
       },
       "status": "succeeded"
     },
+    "9e6eead52042bc46ed592a93950c177850f416dfd432a33a44b4aefd83b8593f": {
+      "external_id": "6GUk8esfntw",
+      "metadata": {
+        "provider": "youtube",
+        "publish_at": "2026-12-04T19:00:00.000Z",
+        "story_id": "theodosia-burr",
+        "video_sha256_24": "44fafd0d2ebccc975d822147"
+      },
+      "status": "succeeded"
+    },
     "a1a21530d5328fd6e45adc167cac8094c9ee1ad224e39800c35573169f810b2f": {
       "external_id": "6ae4642f58a62337fb791618",
       "metadata": {
