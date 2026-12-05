@@ -2,15 +2,6 @@
   {
     "date": "2026-10-09",
     "story": "tunguska-event",
-    "lang": "fa",
-    "status": "error",
-    "beats_checked": 0,
-    "reason": "beat check failed: FileNotFoundError: [Errno 2] No such file or directory: 'ffmpeg'",
-    "events": []
-  },
-  {
-    "date": "2026-10-09",
-    "story": "tunguska-event",
     "lang": "en",
     "status": "ok",
     "beats_checked": 6,
@@ -657,6 +648,15 @@
   {
     "date": "2026-12-04",
     "story": "theodosia-burr",
+    "lang": "en",
+    "status": "ok",
+    "beats_checked": 6,
+    "reason": "",
+    "events": []
+  },
+  {
+    "date": "2026-12-05",
+    "story": "rudolf-diesel",
     "lang": "en",
     "status": "ok",
     "beats_checked": 6,

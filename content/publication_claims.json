@@ -739,6 +739,16 @@
       },
       "status": "succeeded"
     },
+    "7a9d88fcc6bfbfc02917224674f3cea38462fc2733d573f3a70a2c55181c1877": {
+      "external_id": "PQGcgzDzGUg",
+      "metadata": {
+        "provider": "youtube",
+        "publish_at": "2026-12-05T19:00:00.000Z",
+        "story_id": "rudolf-diesel",
+        "video_sha256_24": "c8f6dadc0a49beafd27205e8"
+      },
+      "status": "succeeded"
+    },
     "7c64d99bbe09467e957780d797dcee4fe323de6f44d9ab14d94adbad45798391": {
       "external_id": "6b062555615ec212af710ebc",
       "metadata": {
