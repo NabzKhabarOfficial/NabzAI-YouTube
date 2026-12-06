@@ -20,12 +20,12 @@
     "03_2026-12-09_2127_jersey-devil_story",
     "04_2026-12-10_2132_mad-gasser-of-mattoon",
     "04_2026-12-10_2132_mad-gasser-of-mattoon_story",
-    "07_2026-12-06_2130_greenbrier-ghost",
-    "07_2026-12-06_2130_greenbrier-ghost_story"
+    "05_2026-12-11_2129_devil-footprints",
+    "06_2026-12-12_2126_rendlesham-forest-incident"
   ],
   "last_fail": "01_2026-11-02_1329_roanoke-colony: RuntimeError: Buffer queue state is unknown; provider reconciliation required before any mutation",
   "org_id": "6aca87101f8562f188533a3e",
-  "report_week": "2026-11-30",
+  "report_week": "2026-12-07",
   "sent": {
     "01_2026-10-11_2137_carroll-deering": {
       "at": "2026-10-11T14:52+03:30",
@@ -834,6 +834,16 @@
       "story_v": 2,
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/05_2026-12-04_2127_monster-of-florence_story.mp4?v=2"
     },
+    "05_2026-12-11_2129_devil-footprints": {
+      "at": "2026-12-07T01:55+03:30",
+      "audio_v": 3,
+      "cap": "ed6d1d2349e7",
+      "due": "2026-12-11T21:29:00+03:30",
+      "kind": "reel",
+      "post_id": "6b15e14537b636f5830589b3",
+      "status": "scheduled",
+      "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/05_2026-12-11_2129_devil-footprints.mp4?v=3"
+    },
     "06_2026-10-14_2134_lead-masks": {
       "at": "2026-10-12T19:59+03:30",
       "audio_v": 3,
@@ -981,6 +991,16 @@
       "story_v": 2,
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/06_2026-12-05_2131_julia-wallace-murder_story.mp4?v=2"
     },
+    "06_2026-12-12_2126_rendlesham-forest-incident": {
+      "at": "2026-12-07T01:55+03:30",
+      "audio_v": 3,
+      "cap": "3c84ffe9eeeb",
+      "due": "2026-12-12T21:26:00+03:30",
+      "kind": "reel",
+      "post_id": "6b15e1455a62e4e01af7c8eb",
+      "status": "scheduled",
+      "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/06_2026-12-12_2126_rendlesham-forest-incident.mp4?v=3"
+    },
     "07_2026-10-15_1359_amelia-earhart": {
       "at": "2026-10-13T13:54+03:30",
       "audio_v": 3,
@@ -1070,7 +1090,7 @@
       "due": "2026-12-06T21:30:00+03:30",
       "kind": "reel",
       "post_id": "6b0e628a48bc0a8b6ee5305a",
-      "status": "scheduled",
+      "status": "sent",
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/07_2026-12-06_2130_greenbrier-ghost.mp4?v=3"
     },
     "07_2026-12-06_2130_greenbrier-ghost_story": {
@@ -1080,7 +1100,7 @@
       "due": "2026-12-06T21:45:00+03:30",
       "kind": "story",
       "post_id": "6b0fe5be0ce02d2e29680b55",
-      "status": "scheduled",
+      "status": "sent",
       "story_v": 2,
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/07_2026-12-06_2130_greenbrier-ghost_story.mp4?v=2"
     },

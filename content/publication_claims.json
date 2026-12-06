@@ -980,6 +980,16 @@
       },
       "status": "succeeded"
     },
+    "a3c32477a93076cca359b01937ba58bf9938b77ae6f0c1cefcfa5677d148f729": {
+      "external_id": "6b15e1455a62e4e01af7c8eb",
+      "metadata": {
+        "due": "2026-12-12T21:26:00+03:30",
+        "kind": "reel",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/06_2026-12-12_2126_rendlesham-forest-incident.mp4?v=3"
+      },
+      "status": "succeeded"
+    },
     "a9cb93e05891b894b7d16fad8c71051bd15084f9ceb2aa3743bf63ef6496f69d": {
       "external_id": "Ek_kWuULRyY",
       "metadata": {
@@ -1588,6 +1598,16 @@
         "kind": "story",
         "provider": "buffer",
         "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/01_2026-11-30_2130_keddie-cabin-murders_story.mp4?v=2"
+      },
+      "status": "succeeded"
+    },
+    "f2b74e4d56e0ffcd02002168ac64b009f5891c29d7163552eca0b21620cc035f": {
+      "external_id": "6b15e14537b636f5830589b3",
+      "metadata": {
+        "due": "2026-12-11T21:29:00+03:30",
+        "kind": "reel",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/05_2026-12-11_2129_devil-footprints.mp4?v=3"
       },
       "status": "succeeded"
     },
