@@ -1240,6 +1240,16 @@
       },
       "status": "succeeded"
     },
+    "c797158d748364e17d4fa847f20b798e3d478e4b6bd3acc1a94e722d00b08872": {
+      "external_id": "E2iMss4clZw",
+      "metadata": {
+        "provider": "youtube",
+        "publish_at": "2026-12-06T19:00:00.000Z",
+        "story_id": "michael-rockefeller",
+        "video_sha256_24": "2f63f8b418a753ddbfa89a2b"
+      },
+      "status": "succeeded"
+    },
     "c864964341f2b5b5df0bae122283a69591f608556fa9e94b25fdb47b0a64a954": {
       "external_id": "6b04082bbeaafcdbe0de4e15",
       "metadata": {

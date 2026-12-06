@@ -2,15 +2,6 @@
   {
     "date": "2026-10-09",
     "story": "tunguska-event",
-    "lang": "en",
-    "status": "ok",
-    "beats_checked": 6,
-    "reason": "",
-    "events": []
-  },
-  {
-    "date": "2026-10-09",
-    "story": "tunguska-event",
     "lang": "fa",
     "status": "ok",
     "beats_checked": 6,
@@ -657,6 +648,15 @@
   {
     "date": "2026-12-05",
     "story": "rudolf-diesel",
+    "lang": "en",
+    "status": "ok",
+    "beats_checked": 6,
+    "reason": "",
+    "events": []
+  },
+  {
+    "date": "2026-12-06",
+    "story": "michael-rockefeller",
     "lang": "en",
     "status": "ok",
     "beats_checked": 6,

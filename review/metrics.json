@@ -1,22 +1,22 @@
 {
-  "duration_seconds": 28.8,
+  "duration_seconds": 32.6,
   "resolution": "1080x1920",
   "video_codec": "h264",
   "audio_codec": "aac",
-  "file_mb": 10.25,
+  "file_mb": 14.36,
   "audio": {
-    "mean_volume": -18.0,
-    "max_volume": -0.4
+    "mean_volume": -18.1,
+    "max_volume": -0.3
   },
   "image_sources": [
-    "hfspace",
-    "hfspace",
-    "hfspace",
-    "hfspace",
-    "hfspace",
-    "hfspace"
+    "cloudflare",
+    "cloudflare",
+    "cloudflare",
+    "cloudflare",
+    "cloudflare",
+    "cloudflare"
   ],
   "quality_passed": true,
-  "story_id": "rudolf-diesel",
+  "story_id": "michael-rockefeller",
   "story_bank": ""
 }
