@@ -1638,6 +1638,16 @@
       },
       "status": "succeeded"
     },
+    "f76301c5959960d00e8c80f814d7dd6fae000eaa48ca31f626148ff7c92e5144": {
+      "external_id": "2h3EMebyM1s",
+      "metadata": {
+        "provider": "youtube",
+        "publish_at": "2026-12-07T19:00:00.000Z",
+        "story_id": "edgar-allan-poe-death",
+        "video_sha256_24": "1ea3aa05b1599097cf5166ee"
+      },
+      "status": "succeeded"
+    },
     "f902e7f98ad891444474d54335a69b331ec820f0a785f812a73c6c3826ad0e6e": {
       "external_id": "6b062554919291941325bd4d",
       "metadata": {
