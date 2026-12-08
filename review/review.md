@@ -1,12 +1,12 @@
-# Review: Princess Doe: The Girl in Cedar Ridge
+# Review: The Peter Bergmann Identity Mystery
 
 | Check | Result |
 |---|---|
-| duration 20-40s | OK (32.5s) |
+| duration 20-40s | OK (30.3s) |
 | vertical 1080x1920 | OK (1080x1920) |
-| audio not too quiet | OK (-18.1 dB) |
-| no clipping | OK (-0.3 dB) |
+| audio not too quiet | OK (-18.0 dB) |
+| no clipping | OK (-0.4 dB) |
 
-Images: cloudflare, cloudflare, cloudflare, cloudflare, cloudflare, cloudflare
+Images: hfspace, hfspace, hfspace, hfspace, hfspace, hfspace
 
 

@@ -1,14 +1,5 @@
 [
   {
-    "date": "2026-10-10",
-    "story": "antikythera-mechanism",
-    "lang": "fa",
-    "status": "ok",
-    "beats_checked": 6,
-    "reason": "",
-    "events": []
-  },
-  {
     "date": "2026-10-11",
     "story": "db-cooper",
     "lang": "en",
@@ -635,6 +626,15 @@
   {
     "date": "2026-12-08",
     "story": "princess-doe",
+    "lang": "en",
+    "status": "ok",
+    "beats_checked": 6,
+    "reason": "",
+    "events": []
+  },
+  {
+    "date": "2026-12-09",
+    "story": "peter-bergmann",
     "lang": "en",
     "status": "ok",
     "beats_checked": 6,

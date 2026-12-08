@@ -809,6 +809,16 @@
       },
       "status": "succeeded"
     },
+    "833ba548f2ee2be10311bf05e9cd07be4f5bcfa1555f4a2b2bdd9efafc98785b": {
+      "external_id": "UW9NqfdHY7g",
+      "metadata": {
+        "provider": "youtube",
+        "publish_at": "2026-12-09T19:00:00.000Z",
+        "story_id": "peter-bergmann",
+        "video_sha256_24": "da02cbe5ce2071a8b4b85514"
+      },
+      "status": "succeeded"
+    },
     "84bd364f72789493712dc2a49528171fd49f2f0887959819695a59db17cece60": {
       "external_id": "6b0fe5be0ce02d2e29680b55",
       "metadata": {
