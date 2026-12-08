@@ -12,8 +12,6 @@
   "fail_streak": 0,
   "films_page": "9e43fe38f018",
   "hosted": [
-    "01_2026-12-07_2125_spring-heeled-jack",
-    "01_2026-12-07_2125_spring-heeled-jack_story",
     "02_2026-12-08_2127_beast-of-gevaudan",
     "02_2026-12-08_2127_beast-of-gevaudan_story",
     "03_2026-12-09_2127_jersey-devil",
@@ -21,7 +19,9 @@
     "04_2026-12-10_2132_mad-gasser-of-mattoon",
     "04_2026-12-10_2132_mad-gasser-of-mattoon_story",
     "05_2026-12-11_2129_devil-footprints",
-    "06_2026-12-12_2126_rendlesham-forest-incident"
+    "05_2026-12-11_2129_devil-footprints_story",
+    "06_2026-12-12_2126_rendlesham-forest-incident",
+    "06_2026-12-12_2126_rendlesham-forest-incident_story"
   ],
   "last_fail": "01_2026-11-02_1329_roanoke-colony: RuntimeError: Buffer queue state is unknown; provider reconciliation required before any mutation",
   "org_id": "6aca87101f8562f188533a3e",
@@ -197,7 +197,7 @@
       "due": "2026-12-07T21:25:00+03:30",
       "kind": "reel",
       "post_id": "6b113751aca4f99f4ed55707",
-      "status": "scheduled",
+      "status": "sent",
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/01_2026-12-07_2125_spring-heeled-jack.mp4?v=3"
     },
     "01_2026-12-07_2125_spring-heeled-jack_story": {
@@ -207,7 +207,7 @@
       "due": "2026-12-07T21:40:00+03:30",
       "kind": "story",
       "post_id": "6b1288dc64a134a793988d74",
-      "status": "scheduled",
+      "status": "sent",
       "story_v": 2,
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/01_2026-12-07_2125_spring-heeled-jack_story.mp4?v=2"
     },
@@ -844,6 +844,17 @@
       "status": "scheduled",
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/05_2026-12-11_2129_devil-footprints.mp4?v=3"
     },
+    "05_2026-12-11_2129_devil-footprints_story": {
+      "at": "2026-12-08T08:01+03:30",
+      "audio_v": 1,
+      "cap": "da39a3ee5e6b",
+      "due": "2026-12-11T21:44:00+03:30",
+      "kind": "story",
+      "post_id": "6b178894633bd0885bb0f9bf",
+      "status": "scheduled",
+      "story_v": 2,
+      "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/05_2026-12-11_2129_devil-footprints_story.mp4?v=2"
+    },
     "06_2026-10-14_2134_lead-masks": {
       "at": "2026-10-12T19:59+03:30",
       "audio_v": 3,
@@ -1000,6 +1011,17 @@
       "post_id": "6b15e1455a62e4e01af7c8eb",
       "status": "scheduled",
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/06_2026-12-12_2126_rendlesham-forest-incident.mp4?v=3"
+    },
+    "06_2026-12-12_2126_rendlesham-forest-incident_story": {
+      "at": "2026-12-08T08:01+03:30",
+      "audio_v": 1,
+      "cap": "da39a3ee5e6b",
+      "due": "2026-12-12T21:41:00+03:30",
+      "kind": "story",
+      "post_id": "6b178894633bd0885bb0f9f4",
+      "status": "scheduled",
+      "story_v": 2,
+      "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/06_2026-12-12_2126_rendlesham-forest-incident_story.mp4?v=2"
     },
     "07_2026-10-15_1359_amelia-earhart": {
       "at": "2026-10-13T13:54+03:30",
