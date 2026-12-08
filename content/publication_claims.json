@@ -769,6 +769,16 @@
       },
       "status": "succeeded"
     },
+    "7faa1a71c3995109f4e354b4182b45642d55f4362ff48d77cb94f679caedc37a": {
+      "external_id": "vqNK9FF6bxE",
+      "metadata": {
+        "provider": "youtube",
+        "publish_at": "2026-12-08T19:00:00.000Z",
+        "story_id": "princess-doe",
+        "video_sha256_24": "02b13d62a0833c213e3fb8a0"
+      },
+      "status": "succeeded"
+    },
     "81e705983575c42787fb05d6aff625db63c3cc5463931fbe42fc0ef4f08c1d35": {
       "external_id": "6af38b7c91300263f781aabf",
       "metadata": {
