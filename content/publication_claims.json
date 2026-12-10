@@ -856,6 +856,16 @@
       },
       "status": "succeeded"
     },
+    "882e955df1360497cf9a78b70d78e81f0495945e7166acc742044fb8995e8605": {
+      "external_id": "bkpvCKT9CFs",
+      "metadata": {
+        "provider": "youtube",
+        "publish_at": "2026-12-10T19:00:00.000Z",
+        "story_id": "jennifer-fairgate",
+        "video_sha256_24": "8c10d5e1792960a4b465ce27"
+      },
+      "status": "succeeded"
+    },
     "897e92a8a0d58ceab2ac6e9aa94b90a236d4202b2aa615905ea705b7a71b190d": {
       "external_id": "6adf7304fc9719069070ffa0",
       "metadata": {
