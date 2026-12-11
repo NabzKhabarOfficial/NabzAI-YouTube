@@ -12,16 +12,12 @@
   "fail_streak": 0,
   "films_page": "9e43fe38f018",
   "hosted": [
-    "02_2026-12-08_2127_beast-of-gevaudan",
-    "02_2026-12-08_2127_beast-of-gevaudan_story",
-    "03_2026-12-09_2127_jersey-devil",
-    "03_2026-12-09_2127_jersey-devil_story",
-    "04_2026-12-10_2132_mad-gasser-of-mattoon",
-    "04_2026-12-10_2132_mad-gasser-of-mattoon_story",
+    "01_2026-12-14_2134_cash-landrum-incident",
     "05_2026-12-11_2129_devil-footprints",
     "05_2026-12-11_2129_devil-footprints_story",
     "06_2026-12-12_2126_rendlesham-forest-incident",
-    "06_2026-12-12_2126_rendlesham-forest-incident_story"
+    "06_2026-12-12_2126_rendlesham-forest-incident_story",
+    "07_2026-12-13_2126_shag-harbour-incident"
   ],
   "last_fail": "01_2026-11-02_1329_roanoke-colony: RuntimeError: Buffer queue state is unknown; provider reconciliation required before any mutation",
   "org_id": "6aca87101f8562f188533a3e",
@@ -211,6 +207,16 @@
       "story_v": 2,
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/01_2026-12-07_2125_spring-heeled-jack_story.mp4?v=2"
     },
+    "01_2026-12-14_2134_cash-landrum-incident": {
+      "at": "2026-12-11T11:38+03:30",
+      "audio_v": 3,
+      "cap": "88e949c95ff7",
+      "due": "2026-12-14T21:34:00+03:30",
+      "kind": "reel",
+      "post_id": "6b1bafc9f8a960ad80f77d89",
+      "status": "scheduled",
+      "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/01_2026-12-14_2134_cash-landrum-incident.mp4?v=3"
+    },
     "02_2026-10-12_2049_flight-19": {
       "at": "2026-10-10T23:22+03:30",
       "cap": "58d64045b536",
@@ -373,7 +379,7 @@
       "due": "2026-12-08T21:27:00+03:30",
       "kind": "reel",
       "post_id": "6b1137527523b604be76fc8f",
-      "status": "scheduled",
+      "status": "sent",
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/02_2026-12-08_2127_beast-of-gevaudan.mp4?v=3"
     },
     "02_2026-12-08_2127_beast-of-gevaudan_story": {
@@ -383,7 +389,7 @@
       "due": "2026-12-08T21:42:00+03:30",
       "kind": "story",
       "post_id": "6b1288dc64a134a793988dd6",
-      "status": "scheduled",
+      "status": "sent",
       "story_v": 2,
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/02_2026-12-08_2127_beast-of-gevaudan_story.mp4?v=2"
     },
@@ -528,7 +534,7 @@
       "due": "2026-12-09T21:27:00+03:30",
       "kind": "reel",
       "post_id": "6b1341f6440ea314293ad2f7",
-      "status": "scheduled",
+      "status": "sent",
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/03_2026-12-09_2127_jersey-devil.mp4?v=3"
     },
     "03_2026-12-09_2127_jersey-devil_story": {
@@ -538,7 +544,7 @@
       "due": "2026-12-09T21:42:00+03:30",
       "kind": "story",
       "post_id": "6b148fdd1c202fc1dc2ce93e",
-      "status": "scheduled",
+      "status": "sent",
       "story_v": 2,
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/03_2026-12-09_2127_jersey-devil_story.mp4?v=2"
     },
@@ -717,7 +723,7 @@
       "due": "2026-12-10T21:32:00+03:30",
       "kind": "reel",
       "post_id": "6b1341f7a9e9f3efc0dbf38e",
-      "status": "scheduled",
+      "status": "sent",
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/04_2026-12-10_2132_mad-gasser-of-mattoon.mp4?v=3"
     },
     "04_2026-12-10_2132_mad-gasser-of-mattoon_story": {
@@ -727,7 +733,7 @@
       "due": "2026-12-10T21:47:00+03:30",
       "kind": "story",
       "post_id": "6b148fde917a597feb643ed8",
-      "status": "scheduled",
+      "status": "sent",
       "story_v": 2,
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/04_2026-12-10_2132_mad-gasser-of-mattoon_story.mp4?v=2"
     },
@@ -1125,6 +1131,16 @@
       "status": "sent",
       "story_v": 2,
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/07_2026-12-06_2130_greenbrier-ghost_story.mp4?v=2"
+    },
+    "07_2026-12-13_2126_shag-harbour-incident": {
+      "at": "2026-12-11T11:38+03:30",
+      "audio_v": 3,
+      "cap": "9563dd8f591b",
+      "due": "2026-12-13T21:26:00+03:30",
+      "kind": "reel",
+      "post_id": "6b1bafc9661563a3c291846a",
+      "status": "scheduled",
+      "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/07_2026-12-13_2126_shag-harbour-incident.mp4?v=3"
     },
     "08_2026-10-15_2233_kaz-ii": {
       "at": "2026-10-13T19:31+03:30",

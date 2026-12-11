@@ -508,6 +508,16 @@
       },
       "status": "succeeded"
     },
+    "549876780313574a632d9db1e61e19977f4b11b423bf2c082e72247d756dc795": {
+      "external_id": "6b1bafc9661563a3c291846a",
+      "metadata": {
+        "due": "2026-12-13T21:26:00+03:30",
+        "kind": "reel",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/07_2026-12-13_2126_shag-harbour-incident.mp4?v=3"
+      },
+      "status": "succeeded"
+    },
     "57156f84f6cea82915cc6ffe4c58ddfd35f3fba5528baeef902ec6a5b985fcb6": {
       "external_id": "6b0e628948bc0a8b6ee52eb9",
       "metadata": {
@@ -796,6 +806,16 @@
         "publish_at": "2026-12-08T19:00:00.000Z",
         "story_id": "princess-doe",
         "video_sha256_24": "02b13d62a0833c213e3fb8a0"
+      },
+      "status": "succeeded"
+    },
+    "816df61f9583ce763294a9bf43a3321698e8a51086707a51bc7b36cec17f3650": {
+      "external_id": "6b1bafc9f8a960ad80f77d89",
+      "metadata": {
+        "due": "2026-12-14T21:34:00+03:30",
+        "kind": "reel",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/01_2026-12-14_2134_cash-landrum-incident.mp4?v=3"
       },
       "status": "succeeded"
     },
