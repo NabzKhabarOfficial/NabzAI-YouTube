@@ -14,6 +14,8 @@
   "hosted": [
     "01_2026-12-14_2134_cash-landrum-incident",
     "01_2026-12-14_2134_cash-landrum-incident_story",
+    "02_2026-12-15_2127_phoenix-lights",
+    "03_2026-12-16_2135_ghost-rockets",
     "05_2026-12-11_2129_devil-footprints",
     "05_2026-12-11_2129_devil-footprints_story",
     "06_2026-12-12_2126_rendlesham-forest-incident",
@@ -406,6 +408,16 @@
       "story_v": 2,
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/02_2026-12-08_2127_beast-of-gevaudan_story.mp4?v=2"
     },
+    "02_2026-12-15_2127_phoenix-lights": {
+      "at": "2026-12-11T19:00+03:30",
+      "audio_v": 3,
+      "cap": "e1269f2cdc03",
+      "due": "2026-12-15T21:27:00+03:30",
+      "kind": "reel",
+      "post_id": "6b1c17fd13cdc940ebc35687",
+      "status": "scheduled",
+      "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/02_2026-12-15_2127_phoenix-lights.mp4?v=3"
+    },
     "03_2026-10-13_1353_mh370": {
       "at": "2026-10-12T16:23+03:30",
       "audio_v": 3,
@@ -560,6 +572,16 @@
       "status": "sent",
       "story_v": 2,
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/03_2026-12-09_2127_jersey-devil_story.mp4?v=2"
+    },
+    "03_2026-12-16_2135_ghost-rockets": {
+      "at": "2026-12-11T19:00+03:30",
+      "audio_v": 3,
+      "cap": "80a735750333",
+      "due": "2026-12-16T21:35:00+03:30",
+      "kind": "reel",
+      "post_id": "6b1c17feacf568b9ba3be8a4",
+      "status": "scheduled",
+      "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/03_2026-12-16_2135_ghost-rockets.mp4?v=3"
     },
     "04_2026-10-13_2031_dancing-plague-1518": {
       "at": "2026-10-11T19:12+03:30",

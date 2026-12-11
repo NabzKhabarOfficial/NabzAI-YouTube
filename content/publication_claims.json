@@ -558,6 +558,16 @@
       },
       "status": "succeeded"
     },
+    "5812f996e9928ca57c834ebe719c2ed8af9aa5e03fda51976a508ab33b48dd12": {
+      "external_id": "6b1c17fd13cdc940ebc35687",
+      "metadata": {
+        "due": "2026-12-15T21:27:00+03:30",
+        "kind": "reel",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/02_2026-12-15_2127_phoenix-lights.mp4?v=3"
+      },
+      "status": "succeeded"
+    },
     "5884ad2b00754de0fa1a211745d628fcab01143168c7caf2ca3a7b625baa0441": {
       "external_id": "Ta42lNsbRcU",
       "metadata": {
@@ -759,6 +769,16 @@
         "kind": "reel",
         "provider": "buffer",
         "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/08_2026-11-05_2251_marfa-lights.mp4?v=3"
+      },
+      "status": "succeeded"
+    },
+    "77f658a0b8a91f68abaf86920733b577ec63334de7f72ba582b72328cb525582": {
+      "external_id": "6b1c17feacf568b9ba3be8a4",
+      "metadata": {
+        "due": "2026-12-16T21:35:00+03:30",
+        "kind": "reel",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/03_2026-12-16_2135_ghost-rockets.mp4?v=3"
       },
       "status": "succeeded"
     },
