@@ -1810,10 +1810,144 @@
           ],
           "audio_v": 3,
           "at": "2026-11-30T02:02+03:30"
+        },
+        "shag-harbour-incident": {
+          "voice": "gemini:gemini-3.8-flash-tts:Algenib",
+          "duration": 34.93,
+          "check_words": [
+            "رفتند",
+            "توضیح‌ناپذیر",
+            "ثبت"
+          ],
+          "audio_v": 3,
+          "at": "2026-12-11T11:17+03:30"
+        }
+      },
+      "done": true,
+      "planned_at": "2026-11-30T01:43+03:30",
+      "zip": "https://github.com/NabzKhabarOfficial/NabzAI-YouTube/releases/tag/week-2026-12-07"
+    },
+    "2026-12-14": {
+      "per_day": 1,
+      "plan": [
+        {
+          "n": 1,
+          "id": "cash-landrum-incident",
+          "date": "2026-12-14",
+          "time": "21:34"
+        },
+        {
+          "n": 2,
+          "id": "phoenix-lights",
+          "date": "2026-12-15",
+          "time": "21:27"
+        },
+        {
+          "n": 3,
+          "id": "ghost-rockets",
+          "date": "2026-12-16",
+          "time": "21:35"
+        },
+        {
+          "n": 4,
+          "id": "vela-incident",
+          "date": "2026-12-17",
+          "time": "21:32"
+        },
+        {
+          "n": 5,
+          "id": "oakville-blobs",
+          "date": "2026-12-18",
+          "time": "21:34"
+        },
+        {
+          "n": 6,
+          "id": "bermuda-triangle",
+          "date": "2026-12-19",
+          "time": "21:27"
+        },
+        {
+          "n": 7,
+          "id": "dragon-triangle",
+          "date": "2026-12-20",
+          "time": "21:35"
+        }
+      ],
+      "built": {
+        "cash-landrum-incident": {
+          "voice": "gemini:gemini-3.8-flash-tts:Algenib",
+          "duration": 40.4,
+          "check_words": [
+            "هافمن",
+            "بودند",
+            "می‌کردند",
+            "علائم",
+            "علت",
+            "اختلاف",
+            "پیدا",
+            "ثبت",
+            "کرده‌اند",
+            "اما"
+          ],
+          "audio_v": 3,
+          "at": "2026-12-11T11:22+03:30"
+        },
+        "phoenix-lights": {
+          "voice": "gemini:gemini-3.8-flash-tts:Algenib",
+          "duration": 30.7,
+          "check_words": [
+            "رسید",
+            "ثابت",
+            "شهری",
+            "دیدند",
+            "توضیح",
+            "می‌دهند"
+          ],
+          "audio_v": 3,
+          "at": "2026-12-11T11:26+03:30"
+        },
+        "ghost-rockets": {
+          "voice": "gemini:gemini-3.8-flash-tts:Algenib",
+          "duration": 37.9,
+          "check_words": [
+            "سوئد",
+            "قطعی",
+            "توضیح‌ناپذیر",
+            "است",
+            "ثابت"
+          ],
+          "audio_v": 3,
+          "at": "2026-12-11T11:30+03:30"
+        },
+        "vela-incident": {
+          "voice": "gemini:gemini-3.8-flash-tts:Algenib",
+          "duration": 30.17,
+          "check_words": [
+            "ماهواره‌ای",
+            "هسته‌ای",
+            "ثبت",
+            "ناهنجاری",
+            "مطرح",
+            "راز"
+          ],
+          "audio_v": 3,
+          "at": "2026-12-11T11:33+03:30"
+        },
+        "oakville-blobs": {
+          "voice": "gemini:gemini-3.8-flash-tts:Algenib",
+          "duration": 37.2,
+          "check_words": [
+            "ژلاتینی",
+            "اوک‌ویل",
+            "مطالعه",
+            "کنترل‌شده‌ای"
+          ],
+          "audio_v": 3,
+          "at": "2026-12-11T11:37+03:30"
         }
       },
       "done": false,
-      "planned_at": "2026-11-30T01:43+03:30"
+      "planned_at": "2026-12-11T11:18+03:30"
     }
   },
   "carousels": {
