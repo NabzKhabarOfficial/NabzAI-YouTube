@@ -13,11 +13,13 @@
   "films_page": "9e43fe38f018",
   "hosted": [
     "01_2026-12-14_2134_cash-landrum-incident",
+    "01_2026-12-14_2134_cash-landrum-incident_story",
     "05_2026-12-11_2129_devil-footprints",
     "05_2026-12-11_2129_devil-footprints_story",
     "06_2026-12-12_2126_rendlesham-forest-incident",
     "06_2026-12-12_2126_rendlesham-forest-incident_story",
-    "07_2026-12-13_2126_shag-harbour-incident"
+    "07_2026-12-13_2126_shag-harbour-incident",
+    "07_2026-12-13_2126_shag-harbour-incident_story"
   ],
   "last_fail": "01_2026-11-02_1329_roanoke-colony: RuntimeError: Buffer queue state is unknown; provider reconciliation required before any mutation",
   "org_id": "6aca87101f8562f188533a3e",
@@ -216,6 +218,17 @@
       "post_id": "6b1bafc9f8a960ad80f77d89",
       "status": "scheduled",
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/01_2026-12-14_2134_cash-landrum-incident.mp4?v=3"
+    },
+    "01_2026-12-14_2134_cash-landrum-incident_story": {
+      "at": "2026-12-11T13:01+03:30",
+      "audio_v": 1,
+      "cap": "da39a3ee5e6b",
+      "due": "2026-12-14T21:49:00+03:30",
+      "kind": "story",
+      "post_id": "6b1bc33ffed779e3434a6470",
+      "status": "scheduled",
+      "story_v": 2,
+      "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/01_2026-12-14_2134_cash-landrum-incident_story.mp4?v=2"
     },
     "02_2026-10-12_2049_flight-19": {
       "at": "2026-10-10T23:22+03:30",
@@ -1141,6 +1154,17 @@
       "post_id": "6b1bafc9661563a3c291846a",
       "status": "scheduled",
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/07_2026-12-13_2126_shag-harbour-incident.mp4?v=3"
+    },
+    "07_2026-12-13_2126_shag-harbour-incident_story": {
+      "at": "2026-12-11T13:01+03:30",
+      "audio_v": 1,
+      "cap": "da39a3ee5e6b",
+      "due": "2026-12-13T21:41:00+03:30",
+      "kind": "story",
+      "post_id": "6b1bc33e60700427ded517d8",
+      "status": "scheduled",
+      "story_v": 2,
+      "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/07_2026-12-13_2126_shag-harbour-incident_story.mp4?v=2"
     },
     "08_2026-10-15_2233_kaz-ii": {
       "at": "2026-10-13T19:31+03:30",
