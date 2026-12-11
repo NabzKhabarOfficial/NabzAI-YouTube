@@ -1,5 +1,15 @@
 {
   "claims": {
+    "01d2086cb7f9af86d3b148467da76a5eff1fd6ef5c638bf85ae8e3dd751a2772": {
+      "external_id": "kweyORPbNcc",
+      "metadata": {
+        "provider": "youtube",
+        "publish_at": "2026-12-11T19:00:00.000Z",
+        "story_id": "setagaya-family-murders",
+        "video_sha256_24": "6972e9a6e622c91bf05ad2eb"
+      },
+      "status": "succeeded"
+    },
     "0297ac45c4d891eebd65b40d858a56cc6e63872e61710357b2bee4d9186c46f8": {
       "external_id": "6b05ae3e15f4fbd321069b6f",
       "metadata": {

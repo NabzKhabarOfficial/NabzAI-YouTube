@@ -1,14 +1,5 @@
 [
   {
-    "date": "2026-10-12",
-    "story": "flight-19",
-    "lang": "en",
-    "status": "ok",
-    "beats_checked": 6,
-    "reason": "",
-    "events": []
-  },
-  {
     "date": "2026-10-13",
     "story": "dancing-plague-1518",
     "lang": "en",
@@ -627,5 +618,21 @@
     "beats_checked": 6,
     "reason": "",
     "events": []
+  },
+  {
+    "date": "2026-12-11",
+    "story": "setagaya-family-murders",
+    "lang": "en",
+    "status": "ok",
+    "beats_checked": 6,
+    "reason": "",
+    "events": [
+      {
+        "word": "openness",
+        "heard": "The scenes open this contra with the enduring absence of an arrest.",
+        "score": 0.56,
+        "kept": null
+      }
+    ]
   }
 ]
