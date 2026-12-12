@@ -1664,6 +1664,16 @@
       },
       "status": "succeeded"
     },
+    "e9051072417d770f518592357d528b0fb3653fdd41051ddb2029ab2f4ea73b66": {
+      "external_id": "Kmn2_y1pn94",
+      "metadata": {
+        "provider": "youtube",
+        "publish_at": "2026-12-12T19:00:00.000Z",
+        "story_id": "keddie-cabin-murders",
+        "video_sha256_24": "23f88e7e67fed2633d6f6480"
+      },
+      "status": "succeeded"
+    },
     "eaaee376a8eb86c539228663d48b1b23414064c2f42a5dc819d298263840a8e5": {
       "external_id": "w9DiZ_72lis",
       "metadata": {
