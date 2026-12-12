@@ -15,9 +15,9 @@
     "01_2026-12-14_2134_cash-landrum-incident",
     "01_2026-12-14_2134_cash-landrum-incident_story",
     "02_2026-12-15_2127_phoenix-lights",
+    "02_2026-12-15_2127_phoenix-lights_story",
     "03_2026-12-16_2135_ghost-rockets",
-    "05_2026-12-11_2129_devil-footprints",
-    "05_2026-12-11_2129_devil-footprints_story",
+    "03_2026-12-16_2135_ghost-rockets_story",
     "06_2026-12-12_2126_rendlesham-forest-incident",
     "06_2026-12-12_2126_rendlesham-forest-incident_story",
     "07_2026-12-13_2126_shag-harbour-incident",
@@ -418,6 +418,17 @@
       "status": "scheduled",
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/02_2026-12-15_2127_phoenix-lights.mp4?v=3"
     },
+    "02_2026-12-15_2127_phoenix-lights_story": {
+      "at": "2026-12-12T11:17+03:30",
+      "audio_v": 1,
+      "cap": "da39a3ee5e6b",
+      "due": "2026-12-15T21:42:00+03:30",
+      "kind": "story",
+      "post_id": "6b1cfc83e4127730e14ac1ce",
+      "status": "scheduled",
+      "story_v": 2,
+      "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/02_2026-12-15_2127_phoenix-lights_story.mp4?v=2"
+    },
     "03_2026-10-13_1353_mh370": {
       "at": "2026-10-12T16:23+03:30",
       "audio_v": 3,
@@ -582,6 +593,17 @@
       "post_id": "6b1c17feacf568b9ba3be8a4",
       "status": "scheduled",
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/03_2026-12-16_2135_ghost-rockets.mp4?v=3"
+    },
+    "03_2026-12-16_2135_ghost-rockets_story": {
+      "at": "2026-12-12T11:17+03:30",
+      "audio_v": 1,
+      "cap": "da39a3ee5e6b",
+      "due": "2026-12-16T21:50:00+03:30",
+      "kind": "story",
+      "post_id": "6b1cfc84eb81417f37f788d2",
+      "status": "scheduled",
+      "story_v": 2,
+      "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/03_2026-12-16_2135_ghost-rockets_story.mp4?v=2"
     },
     "04_2026-10-13_2031_dancing-plague-1518": {
       "at": "2026-10-11T19:12+03:30",
@@ -882,7 +904,7 @@
       "due": "2026-12-11T21:29:00+03:30",
       "kind": "reel",
       "post_id": "6b15e14537b636f5830589b3",
-      "status": "scheduled",
+      "status": "sent",
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/05_2026-12-11_2129_devil-footprints.mp4?v=3"
     },
     "05_2026-12-11_2129_devil-footprints_story": {
@@ -892,7 +914,7 @@
       "due": "2026-12-11T21:44:00+03:30",
       "kind": "story",
       "post_id": "6b178894633bd0885bb0f9bf",
-      "status": "scheduled",
+      "status": "sent",
       "story_v": 2,
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/05_2026-12-11_2129_devil-footprints_story.mp4?v=2"
     },

@@ -1070,6 +1070,16 @@
       },
       "status": "succeeded"
     },
+    "a28d80d865598e2c070282e15c2d2332d110492270546d3a28a6229966435024": {
+      "external_id": "6b1cfc84eb81417f37f788d2",
+      "metadata": {
+        "due": "2026-12-16T21:50:00+03:30",
+        "kind": "story",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/03_2026-12-16_2135_ghost-rockets_story.mp4?v=2"
+      },
+      "status": "succeeded"
+    },
     "a31797b4a74738abe7bffb7c6c8187737581722f0ff2cc56be99bb696a54adf4": {
       "external_id": "8pnf1BtqDyc",
       "metadata": {
@@ -1681,6 +1691,16 @@
         "publish_at": "2026-11-06T19:00:00.000Z",
         "story_id": "rongorongo",
         "video_sha256_24": "f3127c67c4d07fcf577dcb88"
+      },
+      "status": "succeeded"
+    },
+    "eee9890618aa3f2edb5905a08bfd9a7c7e2051f1507f10fadecfc50682bb771a": {
+      "external_id": "6b1cfc83e4127730e14ac1ce",
+      "metadata": {
+        "due": "2026-12-15T21:42:00+03:30",
+        "kind": "story",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/02_2026-12-15_2127_phoenix-lights_story.mp4?v=2"
       },
       "status": "succeeded"
     },
