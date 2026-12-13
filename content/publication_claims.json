@@ -648,6 +648,16 @@
       },
       "status": "succeeded"
     },
+    "6525a3619c75029eb94b8bfa1f35aa0b0e2f1006308e0b41431e564ab69e0529": {
+      "external_id": "6b1e353bcc218f1d9788f63b",
+      "metadata": {
+        "due": "2026-12-17T21:32:00+03:30",
+        "kind": "reel",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/04_2026-12-17_2132_vela-incident.mp4?v=3"
+      },
+      "status": "succeeded"
+    },
     "6552e29d0c484dbd5c1f39fd49ef568de74a6bdcaacb86cc9df95604da1209be": {
       "external_id": "6aff16a015631cf5a652b65d",
       "metadata": {
@@ -1257,6 +1267,16 @@
         "publish_at": "2026-11-15T19:00:00.000Z",
         "story_id": "jimmy-hoffa",
         "video_sha256_24": "9ae1179fcf597c9ecf0e2599"
+      },
+      "status": "succeeded"
+    },
+    "b8d727fb487907914f9009ab0058c759eb4a14eca0a74bced1d2438764f6f29e": {
+      "external_id": "6b1e353cbee0e9daaec1a56d",
+      "metadata": {
+        "due": "2026-12-18T21:34:00+03:30",
+        "kind": "reel",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/05_2026-12-18_2134_oakville-blobs.mp4?v=3"
       },
       "status": "succeeded"
     },
