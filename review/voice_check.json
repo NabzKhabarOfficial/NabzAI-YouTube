@@ -1,14 +1,5 @@
 [
   {
-    "date": "2026-10-14",
-    "story": "lead-masks",
-    "lang": "en",
-    "status": "ok",
-    "beats_checked": 6,
-    "reason": "",
-    "events": []
-  },
-  {
     "date": "2026-10-15",
     "story": "hinterkaifeck",
     "lang": "en",
@@ -634,5 +625,21 @@
     "beats_checked": 6,
     "reason": "",
     "events": []
+  },
+  {
+    "date": "2026-12-13",
+    "story": "cleveland-torso-murders",
+    "lang": "en",
+    "status": "ok",
+    "beats_checked": 6,
+    "reason": "",
+    "events": [
+      {
+        "word": "twelve",
+        "heard": "Between 1935 and 1938, at least 12 people were linked to killings.",
+        "score": 0.57,
+        "kept": null
+      }
+    ]
   }
 ]
