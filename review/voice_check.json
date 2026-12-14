@@ -1,14 +1,5 @@
 [
   {
-    "date": "2026-10-15",
-    "story": "hinterkaifeck",
-    "lang": "en",
-    "status": "ok",
-    "beats_checked": 6,
-    "reason": "",
-    "events": []
-  },
-  {
     "date": "2026-10-16",
     "story": "amelia-earhart",
     "lang": "en",
@@ -637,6 +628,22 @@
       {
         "word": "twelve",
         "heard": "Between 1935 and 1938, at least 12 people were linked to killings.",
+        "score": 0.57,
+        "kept": null
+      }
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "story": "texarkana-moonlight-murders",
+    "lang": "en",
+    "status": "ok",
+    "beats_checked": 6,
+    "reason": "",
+    "events": [
+      {
+        "word": "masked",
+        "heard": "Survivors described a mass desalant.  Five people died in later attacks.",
         "score": 0.57,
         "kept": null
       }
