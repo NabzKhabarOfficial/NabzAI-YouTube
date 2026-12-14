@@ -83,6 +83,16 @@
       },
       "status": "succeeded"
     },
+    "0c10c9256233c9fe5cabeb45108cb61f2bfeef9bdc6ae65dfd9c31cbb85f89b0": {
+      "external_id": "6b1f83aa5764005428c09c88",
+      "metadata": {
+        "due": "2026-12-17T21:47:00+03:30",
+        "kind": "story",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/04_2026-12-17_2132_vela-incident_story.mp4?v=2"
+      },
+      "status": "succeeded"
+    },
     "0fa6663e7b189d74179b135ee166e04de6bd11a771b2f9e547166e592a9e5b57": {
       "external_id": "9CR4fSt-qOQ",
       "metadata": {
@@ -488,6 +498,16 @@
         "publish_at": "2026-11-12T19:00:00.000Z",
         "story_id": "kaspar-hauser",
         "video_sha256_24": "159096fb23508133f67e7305"
+      },
+      "status": "succeeded"
+    },
+    "4dc37e84dd1f17862d90f53502987cb0cd149fdde78589906294fbb2576c72cc": {
+      "external_id": "6b1f83ab5f81751efe4ee765",
+      "metadata": {
+        "due": "2026-12-18T21:49:00+03:30",
+        "kind": "story",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/05_2026-12-18_2134_oakville-blobs_story.mp4?v=2"
       },
       "status": "succeeded"
     },
