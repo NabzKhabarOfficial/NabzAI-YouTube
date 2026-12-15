@@ -1,22 +1,22 @@
 {
-  "duration_seconds": 31.2,
+  "duration_seconds": 32.37,
   "resolution": "1080x1920",
   "video_codec": "h264",
   "audio_codec": "aac",
-  "file_mb": 12.95,
+  "file_mb": 11.55,
   "audio": {
     "mean_volume": -18.1,
     "max_volume": -0.3
   },
   "image_sources": [
-    "cloudflare",
-    "cloudflare",
-    "cloudflare",
-    "cloudflare",
-    "cloudflare",
-    "cloudflare"
+    "hfspace",
+    "hfspace",
+    "hfspace",
+    "hfspace",
+    "hfspace",
+    "hfspace"
   ],
   "quality_passed": true,
-  "story_id": "texarkana-moonlight-murders",
+  "story_id": "bible-john",
   "story_bank": ""
 }

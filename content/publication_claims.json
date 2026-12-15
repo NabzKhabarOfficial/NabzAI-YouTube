@@ -698,6 +698,16 @@
       },
       "status": "succeeded"
     },
+    "65bd163f2ae4740cdce12733bba9bfdb0107b398de12856730377b111c1e9044": {
+      "external_id": "M7RGmP4NO3U",
+      "metadata": {
+        "provider": "youtube",
+        "publish_at": "2026-12-15T19:00:00.000Z",
+        "story_id": "bible-john",
+        "video_sha256_24": "200109de63956e0f4854921a"
+      },
+      "status": "succeeded"
+    },
     "66c92fe27993eb0d488b2dd621e7e70f53d5c80a289ed4f66dc18215d1836f6c": {
       "external_id": "6aea4e7a0a183b1b742ca50d",
       "metadata": {

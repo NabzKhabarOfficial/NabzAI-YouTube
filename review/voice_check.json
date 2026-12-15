@@ -1,14 +1,5 @@
 [
   {
-    "date": "2026-10-16",
-    "story": "amelia-earhart",
-    "lang": "en",
-    "status": "ok",
-    "beats_checked": 6,
-    "reason": "",
-    "events": []
-  },
-  {
     "date": "2026-10-17",
     "story": "zodiac-killer",
     "lang": "en",
@@ -648,5 +639,14 @@
         "kept": null
       }
     ]
+  },
+  {
+    "date": "2026-12-15",
+    "story": "bible-john",
+    "lang": "en",
+    "status": "ok",
+    "beats_checked": 6,
+    "reason": "",
+    "events": []
   }
 ]
