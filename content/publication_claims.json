@@ -1410,6 +1410,16 @@
       },
       "status": "succeeded"
     },
+    "c34aa9fa4d194ece70537fe273926dd508a2950aefefb676233e1b73559c4bd8": {
+      "external_id": "TTlwVwXiaTQ",
+      "metadata": {
+        "provider": "youtube",
+        "publish_at": "2026-12-16T19:00:00.000Z",
+        "story_id": "monster-of-florence",
+        "video_sha256_24": "f1e47265a3e7c295e563a4be"
+      },
+      "status": "succeeded"
+    },
     "c361af69160dcfb4a653d77716342c9cbc9322a6b744cdb9636ab1327c0e6add": {
       "external_id": "HBiLpHjrRPA",
       "metadata": {
