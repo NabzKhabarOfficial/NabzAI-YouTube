@@ -12,16 +12,12 @@
   "fail_streak": 0,
   "films_page": "9e43fe38f018",
   "hosted": [
-    "01_2026-12-14_2134_cash-landrum-incident",
-    "01_2026-12-14_2134_cash-landrum-incident_story",
-    "02_2026-12-15_2127_phoenix-lights",
-    "02_2026-12-15_2127_phoenix-lights_story",
-    "03_2026-12-16_2135_ghost-rockets",
-    "03_2026-12-16_2135_ghost-rockets_story",
     "04_2026-12-17_2132_vela-incident",
     "04_2026-12-17_2132_vela-incident_story",
     "05_2026-12-18_2134_oakville-blobs",
-    "05_2026-12-18_2134_oakville-blobs_story"
+    "05_2026-12-18_2134_oakville-blobs_story",
+    "06_2026-12-19_2127_bermuda-triangle",
+    "07_2026-12-20_2135_dragon-triangle"
   ],
   "last_fail": "01_2026-11-02_1329_roanoke-colony: RuntimeError: Buffer queue state is unknown; provider reconciliation required before any mutation",
   "org_id": "6aca87101f8562f188533a3e",
@@ -218,7 +214,7 @@
       "due": "2026-12-14T21:34:00+03:30",
       "kind": "reel",
       "post_id": "6b1bafc9f8a960ad80f77d89",
-      "status": "scheduled",
+      "status": "sent",
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/01_2026-12-14_2134_cash-landrum-incident.mp4?v=3"
     },
     "01_2026-12-14_2134_cash-landrum-incident_story": {
@@ -228,7 +224,7 @@
       "due": "2026-12-14T21:49:00+03:30",
       "kind": "story",
       "post_id": "6b1bc33ffed779e3434a6470",
-      "status": "scheduled",
+      "status": "sent",
       "story_v": 2,
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/01_2026-12-14_2134_cash-landrum-incident_story.mp4?v=2"
     },
@@ -415,7 +411,7 @@
       "due": "2026-12-15T21:27:00+03:30",
       "kind": "reel",
       "post_id": "6b1c17fd13cdc940ebc35687",
-      "status": "scheduled",
+      "status": "sent",
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/02_2026-12-15_2127_phoenix-lights.mp4?v=3"
     },
     "02_2026-12-15_2127_phoenix-lights_story": {
@@ -425,7 +421,7 @@
       "due": "2026-12-15T21:42:00+03:30",
       "kind": "story",
       "post_id": "6b1cfc83e4127730e14ac1ce",
-      "status": "scheduled",
+      "status": "sent",
       "story_v": 2,
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/02_2026-12-15_2127_phoenix-lights_story.mp4?v=2"
     },
@@ -591,7 +587,7 @@
       "due": "2026-12-16T21:35:00+03:30",
       "kind": "reel",
       "post_id": "6b1c17feacf568b9ba3be8a4",
-      "status": "scheduled",
+      "status": "sent",
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/03_2026-12-16_2135_ghost-rockets.mp4?v=3"
     },
     "03_2026-12-16_2135_ghost-rockets_story": {
@@ -601,7 +597,7 @@
       "due": "2026-12-16T21:50:00+03:30",
       "kind": "story",
       "post_id": "6b1cfc84eb81417f37f788d2",
-      "status": "scheduled",
+      "status": "sent",
       "story_v": 2,
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/03_2026-12-16_2135_ghost-rockets_story.mp4?v=2"
     },
@@ -1128,6 +1124,16 @@
       "story_v": 2,
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/06_2026-12-12_2126_rendlesham-forest-incident_story.mp4?v=2"
     },
+    "06_2026-12-19_2127_bermuda-triangle": {
+      "at": "2026-12-17T02:33+03:30",
+      "audio_v": 3,
+      "cap": "b731caa8329d",
+      "due": "2026-12-19T21:27:00+03:30",
+      "kind": "reel",
+      "post_id": "6b2319019cdc00899a5f6a68",
+      "status": "scheduled",
+      "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/06_2026-12-19_2127_bermuda-triangle.mp4?v=3"
+    },
     "07_2026-10-15_1359_amelia-earhart": {
       "at": "2026-10-13T13:54+03:30",
       "audio_v": 3,
@@ -1251,6 +1257,16 @@
       "status": "sent",
       "story_v": 2,
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/07_2026-12-13_2126_shag-harbour-incident_story.mp4?v=2"
+    },
+    "07_2026-12-20_2135_dragon-triangle": {
+      "at": "2026-12-17T02:33+03:30",
+      "audio_v": 3,
+      "cap": "d890bfb0225f",
+      "due": "2026-12-20T21:35:00+03:30",
+      "kind": "reel",
+      "post_id": "6b23190255ab2eb5f0279ccb",
+      "status": "scheduled",
+      "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/07_2026-12-20_2135_dragon-triangle.mp4?v=3"
     },
     "08_2026-10-15_2233_kaz-ii": {
       "at": "2026-10-13T19:31+03:30",

@@ -1053,6 +1053,16 @@
       },
       "status": "succeeded"
     },
+    "9593f340f26f26b41d6d8536422c89ebf6fbbf466757df43d7476e0f6b86e619": {
+      "external_id": "6b2319019cdc00899a5f6a68",
+      "metadata": {
+        "due": "2026-12-19T21:27:00+03:30",
+        "kind": "reel",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/06_2026-12-19_2127_bermuda-triangle.mp4?v=3"
+      },
+      "status": "succeeded"
+    },
     "99b71d2cea0158178d91e68c605b1ea401e5ab636b5ce1d2064147350773c8aa": {
       "external_id": "6aeca23414c42730f5c0db82",
       "metadata": {
@@ -1167,6 +1177,16 @@
         "kind": "reel",
         "provider": "buffer",
         "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/06_2026-12-12_2126_rendlesham-forest-incident.mp4?v=3"
+      },
+      "status": "succeeded"
+    },
+    "a3f60306081b8d65fb3832d67d9492cad4754faec6113a30d11063980be7035b": {
+      "external_id": "6b23190255ab2eb5f0279ccb",
+      "metadata": {
+        "due": "2026-12-20T21:35:00+03:30",
+        "kind": "reel",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/07_2026-12-20_2135_dragon-triangle.mp4?v=3"
       },
       "status": "succeeded"
     },
