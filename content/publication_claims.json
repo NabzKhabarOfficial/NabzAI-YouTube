@@ -270,6 +270,16 @@
       },
       "status": "succeeded"
     },
+    "28ab1c93916777968997bab313a44c9fa18aed54247a7fa012e713478228b037": {
+      "external_id": "FGINgldw994",
+      "metadata": {
+        "provider": "youtube",
+        "publish_at": "2026-12-17T19:00:00.000Z",
+        "story_id": "julia-wallace-murder",
+        "video_sha256_24": "18cca49ac5c8023e32185300"
+      },
+      "status": "succeeded"
+    },
     "2a194a37ab641c1d0baff9ab09e631e1ea2cf4704460fd28d5735c00903fd8e7": {
       "external_id": "6af0d325004e4879a7d9e7b1",
       "metadata": {

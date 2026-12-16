@@ -1,14 +1,5 @@
 [
   {
-    "date": "2026-10-18",
-    "story": "jack-the-ripper",
-    "lang": "en",
-    "status": "ok",
-    "beats_checked": 6,
-    "reason": "",
-    "events": []
-  },
-  {
     "date": "2026-10-19",
     "story": "max-headroom-hijack",
     "lang": "en",
@@ -641,5 +632,21 @@
     "beats_checked": 6,
     "reason": "",
     "events": []
+  },
+  {
+    "date": "2026-12-17",
+    "story": "julia-wallace-murder",
+    "lang": "en",
+    "status": "ok",
+    "beats_checked": 6,
+    "reason": "",
+    "events": [
+      {
+        "word": "Menlove",
+        "heard": "In 1931 Liverpool, William Wallace received a summons to non-existent men of gardens  east.",
+        "score": 0.5,
+        "kept": null
+      }
+    ]
   }
 ]
