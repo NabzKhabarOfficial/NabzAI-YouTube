@@ -410,6 +410,16 @@
       },
       "status": "succeeded"
     },
+    "3c48cf8f3cf83b2b390468d923c3d60a03d717cb2aee1e2a9878bb98224a635e": {
+      "external_id": "6b23ac37756b10591298f9fd",
+      "metadata": {
+        "due": "2026-12-19T21:42:00+03:30",
+        "kind": "story",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/06_2026-12-19_2127_bermuda-triangle_story.mp4?v=2"
+      },
+      "status": "succeeded"
+    },
     "3cdc650c8657d02c58093f67788550bd33cb7dc1feee8a89d454fbda74141991": {
       "external_id": "6ae8acfff1669be3eabd33c5",
       "metadata": {
@@ -936,6 +946,16 @@
         "publish_at": "2026-12-09T19:00:00.000Z",
         "story_id": "peter-bergmann",
         "video_sha256_24": "da02cbe5ce2071a8b4b85514"
+      },
+      "status": "succeeded"
+    },
+    "84a37a30054ea4da99580bcf08dccc03a483dae651e8387f721d98ef57f25e29": {
+      "external_id": "6b23ac37391948b0d0068b5d",
+      "metadata": {
+        "due": "2026-12-20T21:50:00+03:30",
+        "kind": "story",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/07_2026-12-20_2135_dragon-triangle_story.mp4?v=2"
       },
       "status": "succeeded"
     },

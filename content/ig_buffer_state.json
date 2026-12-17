@@ -17,7 +17,9 @@
     "05_2026-12-18_2134_oakville-blobs",
     "05_2026-12-18_2134_oakville-blobs_story",
     "06_2026-12-19_2127_bermuda-triangle",
-    "07_2026-12-20_2135_dragon-triangle"
+    "06_2026-12-19_2127_bermuda-triangle_story",
+    "07_2026-12-20_2135_dragon-triangle",
+    "07_2026-12-20_2135_dragon-triangle_story"
   ],
   "last_fail": "01_2026-11-02_1329_roanoke-colony: RuntimeError: Buffer queue state is unknown; provider reconciliation required before any mutation",
   "org_id": "6aca87101f8562f188533a3e",
@@ -1134,6 +1136,17 @@
       "status": "scheduled",
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/06_2026-12-19_2127_bermuda-triangle.mp4?v=3"
     },
+    "06_2026-12-19_2127_bermuda-triangle_story": {
+      "at": "2026-12-17T13:01+03:30",
+      "audio_v": 1,
+      "cap": "da39a3ee5e6b",
+      "due": "2026-12-19T21:42:00+03:30",
+      "kind": "story",
+      "post_id": "6b23ac37756b10591298f9fd",
+      "status": "scheduled",
+      "story_v": 2,
+      "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/06_2026-12-19_2127_bermuda-triangle_story.mp4?v=2"
+    },
     "07_2026-10-15_1359_amelia-earhart": {
       "at": "2026-10-13T13:54+03:30",
       "audio_v": 3,
@@ -1267,6 +1280,17 @@
       "post_id": "6b23190255ab2eb5f0279ccb",
       "status": "scheduled",
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/07_2026-12-20_2135_dragon-triangle.mp4?v=3"
+    },
+    "07_2026-12-20_2135_dragon-triangle_story": {
+      "at": "2026-12-17T13:01+03:30",
+      "audio_v": 1,
+      "cap": "da39a3ee5e6b",
+      "due": "2026-12-20T21:50:00+03:30",
+      "kind": "story",
+      "post_id": "6b23ac37391948b0d0068b5d",
+      "status": "scheduled",
+      "story_v": 2,
+      "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/07_2026-12-20_2135_dragon-triangle_story.mp4?v=2"
     },
     "08_2026-10-15_2233_kaz-ii": {
       "at": "2026-10-13T19:31+03:30",
