@@ -879,6 +879,16 @@
       },
       "status": "succeeded"
     },
+    "7a637c351bcb26f1a8d7c5400a3453384d19bbbfb120cf7221f80d5ed5c5d58b": {
+      "external_id": "6b2400a7587a335829490f9a",
+      "metadata": {
+        "due": "2026-12-22T21:27:00+03:30",
+        "kind": "reel",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/02_2026-12-22_2127_ulfberht-swords.mp4?v=3"
+      },
+      "status": "succeeded"
+    },
     "7a9d88fcc6bfbfc02917224674f3cea38462fc2733d573f3a70a2c55181c1877": {
       "external_id": "PQGcgzDzGUg",
       "metadata": {
@@ -1030,6 +1040,16 @@
         ],
         "kind": "carousel",
         "provider": "buffer"
+      },
+      "status": "succeeded"
+    },
+    "8aa5b61643bd21f0d41af3d77a588c1be28528e2c085af7e1591fb72e7a92d65": {
+      "external_id": "6b2400a6695db352ad7dd94b",
+      "metadata": {
+        "due": "2026-12-21T21:29:00+03:30",
+        "kind": "reel",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/01_2026-12-21_2129_roman-dodecahedra.mp4?v=3"
       },
       "status": "succeeded"
     },
