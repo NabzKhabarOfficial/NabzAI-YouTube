@@ -1,14 +1,5 @@
 [
   {
-    "date": "2026-10-19",
-    "story": "max-headroom-hijack",
-    "lang": "en",
-    "status": "ok",
-    "beats_checked": 6,
-    "reason": "",
-    "events": []
-  },
-  {
     "date": "2026-10-20",
     "story": "mh370",
     "lang": "en",
@@ -648,5 +639,14 @@
         "kept": null
       }
     ]
+  },
+  {
+    "date": "2026-12-18",
+    "story": "greenbrier-ghost",
+    "lang": "en",
+    "status": "ok",
+    "beats_checked": 6,
+    "reason": "",
+    "events": []
   }
 ]

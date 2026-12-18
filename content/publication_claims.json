@@ -1854,6 +1854,16 @@
       },
       "status": "succeeded"
     },
+    "e9cbe67a74189bb7d813ec0a77b23166d7baf86ea8af67884d47cd383a46a557": {
+      "external_id": "oHkLjlHxIAU",
+      "metadata": {
+        "provider": "youtube",
+        "publish_at": "2026-12-18T19:00:00.000Z",
+        "story_id": "greenbrier-ghost",
+        "video_sha256_24": "b0da5abea626a34ed81a7aa2"
+      },
+      "status": "succeeded"
+    },
     "eaaee376a8eb86c539228663d48b1b23414064c2f42a5dc819d298263840a8e5": {
       "external_id": "w9DiZ_72lis",
       "metadata": {
