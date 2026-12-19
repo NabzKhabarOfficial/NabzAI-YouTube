@@ -460,6 +460,16 @@
       },
       "status": "succeeded"
     },
+    "459fb0d5cd4f5ced6d401360e3f52875ebbfe35d442579dc6637e337a0d16bd3": {
+      "external_id": "NF786b4fsTY",
+      "metadata": {
+        "provider": "youtube",
+        "publish_at": "2026-12-19T19:00:00.000Z",
+        "story_id": "spring-heeled-jack",
+        "video_sha256_24": "923ab2d24455980849f4f447"
+      },
+      "status": "succeeded"
+    },
     "47853eb990f95af21a58b0d6786f40d24fdeab9b3f27e8bcf47a783c98ddd964": {
       "external_id": "Pco6Nn8QyBs",
       "metadata": {

@@ -1,14 +1,5 @@
 [
   {
-    "date": "2026-10-20",
-    "story": "mh370",
-    "lang": "en",
-    "status": "ok",
-    "beats_checked": 6,
-    "reason": "",
-    "events": []
-  },
-  {
     "date": "2026-10-21",
     "story": "oak-island",
     "lang": "en",
@@ -643,6 +634,15 @@
   {
     "date": "2026-12-18",
     "story": "greenbrier-ghost",
+    "lang": "en",
+    "status": "ok",
+    "beats_checked": 6,
+    "reason": "",
+    "events": []
+  },
+  {
+    "date": "2026-12-19",
+    "story": "spring-heeled-jack",
     "lang": "en",
     "status": "ok",
     "beats_checked": 6,
