@@ -1,14 +1,5 @@
 [
   {
-    "date": "2026-10-21",
-    "story": "oak-island",
-    "lang": "en",
-    "status": "ok",
-    "beats_checked": 6,
-    "reason": "",
-    "events": []
-  },
-  {
     "date": "2026-10-22",
     "story": "paula-welden",
     "lang": "en",
@@ -648,5 +639,21 @@
     "beats_checked": 6,
     "reason": "",
     "events": []
+  },
+  {
+    "date": "2026-12-20",
+    "story": "beast-of-gevaudan",
+    "lang": "en",
+    "status": "ok",
+    "beats_checked": 6,
+    "reason": "",
+    "events": [
+      {
+        "word": "Gévaudan",
+        "heard": "From 1,764 to 1,767,  attacks in Gavondon killed and injured residents.",
+        "score": 0.5,
+        "kept": null
+      }
+    ]
   }
 ]

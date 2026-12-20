@@ -1,22 +1,22 @@
 {
-  "duration_seconds": 33.0,
+  "duration_seconds": 33.6,
   "resolution": "1080x1920",
   "video_codec": "h264",
   "audio_codec": "aac",
-  "file_mb": 13.12,
+  "file_mb": 15.6,
   "audio": {
     "mean_volume": -18.0,
     "max_volume": -0.3
   },
   "image_sources": [
-    "hfspace",
-    "hfspace",
-    "hfspace",
-    "hfspace",
-    "hfspace",
-    "hfspace"
+    "cloudflare",
+    "cloudflare",
+    "cloudflare",
+    "cloudflare",
+    "cloudflare",
+    "cloudflare"
   ],
   "quality_passed": true,
-  "story_id": "spring-heeled-jack",
+  "story_id": "beast-of-gevaudan",
   "story_bank": ""
 }

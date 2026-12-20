@@ -1727,6 +1727,16 @@
       },
       "status": "succeeded"
     },
+    "d95a2f3d27504fca44e660eec2dd3a55b2b558bcb316b7ccbac9916232e85364": {
+      "external_id": "WIus75ylkfY",
+      "metadata": {
+        "provider": "youtube",
+        "publish_at": "2026-12-20T19:00:00.000Z",
+        "story_id": "beast-of-gevaudan",
+        "video_sha256_24": "5a0ca2dedd96fbece95ce072"
+      },
+      "status": "succeeded"
+    },
     "dcccfe72094760febe0c918b6f2f7560d5543245742795f2307871579b00558c": {
       "external_id": "6b1288dc64a134a793988dd6",
       "metadata": {
