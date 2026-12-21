@@ -1934,6 +1934,16 @@
       },
       "status": "succeeded"
     },
+    "ee403757b97616b935f5c867a3675f54f2252742386119c72853c9bbf8d412c9": {
+      "external_id": "QBk8DVF_3bU",
+      "metadata": {
+        "provider": "youtube",
+        "publish_at": "2026-12-21T19:00:00.000Z",
+        "story_id": "jersey-devil",
+        "video_sha256_24": "997a1b433a158089571d08f4"
+      },
+      "status": "succeeded"
+    },
     "eee9890618aa3f2edb5905a08bfd9a7c7e2051f1507f10fadecfc50682bb771a": {
       "external_id": "6b1cfc83e4127730e14ac1ce",
       "metadata": {
