@@ -688,6 +688,16 @@
       },
       "status": "succeeded"
     },
+    "5ffcc9d7b76e16d3cbaaf853e54071562c45ab7a94ec2011141223bea537baa5": {
+      "external_id": "52ayUHTWnas",
+      "metadata": {
+        "provider": "youtube",
+        "publish_at": "2026-12-22T19:00:00.000Z",
+        "story_id": "mad-gasser-of-mattoon",
+        "video_sha256_24": "0f4adf1e40f536de56487c95"
+      },
+      "status": "succeeded"
+    },
     "60ea9f00993c850d19d1644012d80341a2286589f7cf97d62fefa5a47a4dff21": {
       "external_id": "ic3MpYI0fFY",
       "metadata": {
