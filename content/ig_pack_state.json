@@ -2071,10 +2071,143 @@
           ],
           "audio_v": 3,
           "at": "2026-12-17T02:32+03:30"
+        },
+        "codex-gigas": {
+          "voice": "gemini:gemini-3.8-flash-tts:Algenib",
+          "duration": 29.83,
+          "check_words": [
+            "نسخه‌ای",
+            "عظیم",
+            "افسانه",
+            "است"
+          ],
+          "audio_v": 3,
+          "at": "2026-12-23T00:30+03:30"
+        },
+        "rohonc-codex": {
+          "voice": "gemini:gemini-3.8-flash-tts:Algenib",
+          "duration": 35.03,
+          "check_words": [
+            "خطی",
+            "پذیرش",
+            "هدف"
+          ],
+          "audio_v": 3,
+          "at": "2026-12-23T00:34+03:30"
+        },
+        "book-of-soyga": {
+          "voice": "gemini:gemini-3.8-flash-tts:Algenib",
+          "duration": 33.77,
+          "check_words": [
+            "دارد",
+            "طبق",
+            "بعد",
+            "بحث"
+          ],
+          "audio_v": 3,
+          "at": "2026-12-23T00:37+03:30"
+        }
+      },
+      "done": true,
+      "planned_at": "2026-12-17T02:20+03:30",
+      "zip": "https://github.com/NabzKhabarOfficial/NabzAI-YouTube/releases/tag/week-2026-12-21"
+    },
+    "2026-12-28": {
+      "per_day": 1,
+      "plan": [
+        {
+          "n": 1,
+          "id": "kryptos",
+          "date": "2026-12-28",
+          "time": "21:35"
+        },
+        {
+          "n": 2,
+          "id": "cicada-3301",
+          "date": "2026-12-29",
+          "time": "21:25"
+        },
+        {
+          "n": 3,
+          "id": "tabbys-star",
+          "date": "2026-12-30",
+          "time": "21:32"
+        },
+        {
+          "n": 4,
+          "id": "oumuamua",
+          "date": "2026-12-31",
+          "time": "21:30"
+        },
+        {
+          "n": 5,
+          "id": "fast-radio-bursts",
+          "date": "2027-01-01",
+          "time": "21:31"
+        },
+        {
+          "n": 6,
+          "id": "mars-methane",
+          "date": "2027-01-02",
+          "time": "21:29"
+        },
+        {
+          "n": 7,
+          "id": "viking-labeled-release",
+          "date": "2027-01-03",
+          "time": "21:27"
+        }
+      ],
+      "built": {
+        "kryptos": {
+          "voice": "gemini:gemini-3.8-flash-tts:Algenib",
+          "duration": 31.1,
+          "check_words": [
+            "مقر",
+            "نصب",
+            "بخش",
+            "خوانده",
+            "نشده‌اند",
+            "است",
+            "قطعه‌ای"
+          ],
+          "audio_v": 3,
+          "at": "2026-12-23T00:41+03:30"
+        },
+        "cicada-3301": {
+          "voice": "gemini:gemini-3.8-flash-tts:Algenib",
+          "duration": 36.1,
+          "check_words": [
+            "آنلاین",
+            "تصویری",
+            "آغاز",
+            "جذب",
+            "هدف",
+            "طراحی"
+          ],
+          "audio_v": 3,
+          "at": "2026-12-23T00:45+03:30"
+        },
+        "tabbys-star": {
+          "voice": "gemini:gemini-3.8-flash-tts:Algenib",
+          "duration": 37.33,
+          "check_words": [
+            "نشان",
+            "سازگار",
+            "است",
+            "طبیعی",
+            "کردند",
+            "هیچ",
+            "نمی‌دهد",
+            "غیرعادی",
+            "تغییر"
+          ],
+          "audio_v": 3,
+          "at": "2026-12-23T00:49+03:30"
         }
       },
       "done": false,
-      "planned_at": "2026-12-17T02:20+03:30"
+      "planned_at": "2026-12-23T00:38+03:30"
     }
   },
   "carousels": {
