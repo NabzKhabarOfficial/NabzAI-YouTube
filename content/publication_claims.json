@@ -440,6 +440,16 @@
       },
       "status": "succeeded"
     },
+    "3e41756ac7839565bcac047c6e4529ddbcc9b561da5b1d83644be6c168f5c2b3": {
+      "external_id": "6b2aea02955a94e58bf3c677",
+      "metadata": {
+        "due": "2026-12-26T21:29:00+03:30",
+        "kind": "reel",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/06_2026-12-26_2129_rohonc-codex.mp4?v=3"
+      },
+      "status": "succeeded"
+    },
     "403c552aed8b56b1785ce04ca134c5ba6e6130d775d704ee52d36382162e9bee": {
       "external_id": "qA94PiDNJRU",
       "metadata": {
@@ -2065,6 +2075,16 @@
         "kind": "story",
         "provider": "buffer",
         "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/05_2026-11-27_2129_peter-bergmann_story.mp4?v=2"
+      },
+      "status": "succeeded"
+    },
+    "fa91a076382ac9cfb430cf65bcfc76602760942dbd31de0a0fc2543796c134f4": {
+      "external_id": "6b2aea01e4cc67a486be93f0",
+      "metadata": {
+        "due": "2026-12-25T21:32:00+03:30",
+        "kind": "reel",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/05_2026-12-25_2132_codex-gigas.mp4?v=3"
       },
       "status": "succeeded"
     },
