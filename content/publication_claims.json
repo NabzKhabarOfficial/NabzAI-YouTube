@@ -1580,6 +1580,26 @@
       },
       "status": "succeeded"
     },
+    "bd9531bb60daa217458136afd61ecc63b5f7d4ecda8c4ada879d586a644db209": {
+      "external_id": "6b2c34753503cc1080c7f703",
+      "metadata": {
+        "due": "2026-12-28T21:50:00+03:30",
+        "kind": "story",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/01_2026-12-28_2135_kryptos_story.mp4?v=2"
+      },
+      "status": "succeeded"
+    },
+    "be09c384bdb708515cea882f14473b1e4ba7364c814f4b9de6c7f9159996ab5c": {
+      "external_id": "6b2c34742880381f1911cb9a",
+      "metadata": {
+        "due": "2026-12-27T21:49:00+03:30",
+        "kind": "story",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/07_2026-12-27_2134_book-of-soyga_story.mp4?v=2"
+      },
+      "status": "succeeded"
+    },
     "bf53f8e12604b97ba2856010a264586df92a434290578ab9f096c8998736b6ce": {
       "external_id": "6b0fe5bd0a296cf1966c4235",
       "metadata": {
