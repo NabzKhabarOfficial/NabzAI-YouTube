@@ -12,6 +12,7 @@
   "fail_streak": 0,
   "films_page": "9e43fe38f018",
   "hosted": [
+    "01_2026-12-28_2135_kryptos",
     "03_2026-12-23_2126_yonaguni-monument",
     "03_2026-12-23_2126_yonaguni-monument_story",
     "04_2026-12-24_2134_copper-scroll",
@@ -19,7 +20,8 @@
     "05_2026-12-25_2132_codex-gigas",
     "05_2026-12-25_2132_codex-gigas_story",
     "06_2026-12-26_2129_rohonc-codex",
-    "06_2026-12-26_2129_rohonc-codex_story"
+    "06_2026-12-26_2129_rohonc-codex_story",
+    "07_2026-12-27_2134_book-of-soyga"
   ],
   "last_fail": "01_2026-11-02_1329_roanoke-colony: RuntimeError: Buffer queue state is unknown; provider reconciliation required before any mutation",
   "org_id": "6aca87101f8562f188533a3e",
@@ -250,6 +252,16 @@
       "status": "sent",
       "story_v": 2,
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/01_2026-12-21_2129_roman-dodecahedra_story.mp4?v=2"
+    },
+    "01_2026-12-28_2135_kryptos": {
+      "at": "2026-12-23T19:01+03:30",
+      "audio_v": 3,
+      "cap": "636c17dd752a",
+      "due": "2026-12-28T21:35:00+03:30",
+      "kind": "reel",
+      "post_id": "6b2be9d88932fa95e7f5f01a",
+      "status": "scheduled",
+      "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/01_2026-12-28_2135_kryptos.mp4?v=3"
     },
     "02_2026-10-12_2049_flight-19": {
       "at": "2026-10-10T23:22+03:30",
@@ -1417,6 +1429,16 @@
       "status": "sent",
       "story_v": 2,
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/07_2026-12-20_2135_dragon-triangle_story.mp4?v=2"
+    },
+    "07_2026-12-27_2134_book-of-soyga": {
+      "at": "2026-12-23T19:01+03:30",
+      "audio_v": 3,
+      "cap": "77b3f90e3a2b",
+      "due": "2026-12-27T21:34:00+03:30",
+      "kind": "reel",
+      "post_id": "6b2be9d7cc7c54bb33d09ed4",
+      "status": "scheduled",
+      "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/07_2026-12-27_2134_book-of-soyga.mp4?v=3"
     },
     "08_2026-10-15_2233_kaz-ii": {
       "at": "2026-10-13T19:31+03:30",
