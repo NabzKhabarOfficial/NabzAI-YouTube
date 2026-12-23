@@ -17,7 +17,9 @@
     "04_2026-12-24_2134_copper-scroll",
     "04_2026-12-24_2134_copper-scroll_story",
     "05_2026-12-25_2132_codex-gigas",
-    "06_2026-12-26_2129_rohonc-codex"
+    "05_2026-12-25_2132_codex-gigas_story",
+    "06_2026-12-26_2129_rohonc-codex",
+    "06_2026-12-26_2129_rohonc-codex_story"
   ],
   "last_fail": "01_2026-11-02_1329_roanoke-colony: RuntimeError: Buffer queue state is unknown; provider reconciliation required before any mutation",
   "org_id": "6aca87101f8562f188533a3e",
@@ -1050,6 +1052,17 @@
       "status": "scheduled",
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/05_2026-12-25_2132_codex-gigas.mp4?v=3"
     },
+    "05_2026-12-25_2132_codex-gigas_story": {
+      "at": "2026-12-23T13:01+03:30",
+      "audio_v": 1,
+      "cap": "da39a3ee5e6b",
+      "due": "2026-12-25T21:47:00+03:30",
+      "kind": "story",
+      "post_id": "6b2b955ab205fc5c2e325761",
+      "status": "scheduled",
+      "story_v": 2,
+      "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/05_2026-12-25_2132_codex-gigas_story.mp4?v=2"
+    },
     "06_2026-10-14_2134_lead-masks": {
       "at": "2026-10-12T19:59+03:30",
       "audio_v": 3,
@@ -1248,6 +1261,17 @@
       "post_id": "6b2aea02955a94e58bf3c677",
       "status": "scheduled",
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/06_2026-12-26_2129_rohonc-codex.mp4?v=3"
+    },
+    "06_2026-12-26_2129_rohonc-codex_story": {
+      "at": "2026-12-23T13:01+03:30",
+      "audio_v": 1,
+      "cap": "da39a3ee5e6b",
+      "due": "2026-12-26T21:44:00+03:30",
+      "kind": "story",
+      "post_id": "6b2b955ab205fc5c2e325762",
+      "status": "scheduled",
+      "story_v": 2,
+      "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/06_2026-12-26_2129_rohonc-codex_story.mp4?v=2"
     },
     "07_2026-10-15_1359_amelia-earhart": {
       "at": "2026-10-13T13:54+03:30",

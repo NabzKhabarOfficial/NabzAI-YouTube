@@ -250,6 +250,16 @@
       },
       "status": "succeeded"
     },
+    "252f1620ae81e6f950a4afe876d641f13ed53f6ec6919020be19f86ad33d6d95": {
+      "external_id": "6b2b955ab205fc5c2e325761",
+      "metadata": {
+        "due": "2026-12-25T21:47:00+03:30",
+        "kind": "story",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/05_2026-12-25_2132_codex-gigas_story.mp4?v=2"
+      },
+      "status": "succeeded"
+    },
     "25374a53c7b0582fbd51923366d884eea024ac1143e2f92c26144ac6ffca3257": {
       "external_id": "6b113751aca4f99f4ed55707",
       "metadata": {
@@ -1036,6 +1046,16 @@
         "publish_at": "2026-11-14T19:00:00.000Z",
         "story_id": "mv-joyita",
         "video_sha256_24": "6ed2bedc737cdbd9eac52e2b"
+      },
+      "status": "succeeded"
+    },
+    "8324e4d947dff19ca7ed76557cfc2e241e6af6754ed011213981b0f2eddaece4": {
+      "external_id": "6b2b955ab205fc5c2e325762",
+      "metadata": {
+        "due": "2026-12-26T21:44:00+03:30",
+        "kind": "story",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/06_2026-12-26_2129_rohonc-codex_story.mp4?v=2"
       },
       "status": "succeeded"
     },
