@@ -1,14 +1,5 @@
 [
   {
-    "date": "2026-10-24",
-    "story": "beale-ciphers",
-    "lang": "en",
-    "status": "ok",
-    "beats_checked": 6,
-    "reason": "",
-    "events": []
-  },
-  {
     "date": "2026-10-25",
     "story": "carroll-deering",
     "lang": "en",
@@ -650,6 +641,15 @@
   {
     "date": "2026-12-22",
     "story": "mad-gasser-of-mattoon",
+    "lang": "en",
+    "status": "ok",
+    "beats_checked": 6,
+    "reason": "",
+    "events": []
+  },
+  {
+    "date": "2026-12-23",
+    "story": "devil-footprints",
     "lang": "en",
     "status": "ok",
     "beats_checked": 6,
