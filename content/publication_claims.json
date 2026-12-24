@@ -648,6 +648,16 @@
       },
       "status": "succeeded"
     },
+    "55cfacf8f6560ffb32ae2eb7a88daaf73c8305a0f63153810cfa52b8e0acb3f7": {
+      "external_id": "6b2d85027d6a8c0c2293660c",
+      "metadata": {
+        "due": "2026-12-29T21:25:00+03:30",
+        "kind": "reel",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/02_2026-12-29_2125_cicada-3301.mp4?v=3"
+      },
+      "status": "succeeded"
+    },
     "57156f84f6cea82915cc6ffe4c58ddfd35f3fba5528baeef902ec6a5b985fcb6": {
       "external_id": "6b0e628948bc0a8b6ee52eb9",
       "metadata": {
@@ -855,6 +865,16 @@
         "kind": "reel",
         "provider": "buffer",
         "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/11_2026-11-06_2211_frederick-valentich.mp4?v=3"
+      },
+      "status": "succeeded"
+    },
+    "68b6e20f625445b3d347d8bd9e3e9726e5376c786048c6c1009ad70f967dbd91": {
+      "external_id": "6b2d8503bc1a406ff0c1ed49",
+      "metadata": {
+        "due": "2026-12-30T21:32:00+03:30",
+        "kind": "reel",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/03_2026-12-30_2132_tabbys-star.mp4?v=3"
       },
       "status": "succeeded"
     },
