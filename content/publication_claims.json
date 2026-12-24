@@ -1660,6 +1660,16 @@
       },
       "status": "succeeded"
     },
+    "c58ebead63f621cb073c49ab2707dafc136a5532a26df89a8acb003a9956d013": {
+      "external_id": "MxsC-fcTgGU",
+      "metadata": {
+        "provider": "youtube",
+        "publish_at": "2026-12-24T19:00:00.000Z",
+        "story_id": "rendlesham-forest-incident",
+        "video_sha256_24": "bb82e93445561835d65c8284"
+      },
+      "status": "succeeded"
+    },
     "c78af4d85abcc6cc48e26efffa0c607147296d4912f61c1ef3e20a052465a569": {
       "external_id": "6aedf99f4525bf695e6cc505",
       "metadata": {

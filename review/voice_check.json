@@ -1,14 +1,5 @@
 [
   {
-    "date": "2026-10-25",
-    "story": "carroll-deering",
-    "lang": "en",
-    "status": "ok",
-    "beats_checked": 6,
-    "reason": "",
-    "events": []
-  },
-  {
     "date": "2026-10-26",
     "story": "ss-baychimo",
     "lang": "en",
@@ -650,6 +641,15 @@
   {
     "date": "2026-12-23",
     "story": "devil-footprints",
+    "lang": "en",
+    "status": "ok",
+    "beats_checked": 6,
+    "reason": "",
+    "events": []
+  },
+  {
+    "date": "2026-12-24",
+    "story": "rendlesham-forest-incident",
     "lang": "en",
     "status": "ok",
     "beats_checked": 6,
