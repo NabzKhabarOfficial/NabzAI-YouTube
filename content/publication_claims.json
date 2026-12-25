@@ -1857,6 +1857,16 @@
       },
       "status": "succeeded"
     },
+    "dc4ad8813d1e0562be099a363c84fe7ef1aa48d95e8db8a44d5a3b4d46f2ebf7": {
+      "external_id": "kXcBz5od_Tc",
+      "metadata": {
+        "provider": "youtube",
+        "publish_at": "2026-12-25T19:00:00.000Z",
+        "story_id": "shag-harbour-incident",
+        "video_sha256_24": "c8e1aae280af86e6b860b83e"
+      },
+      "status": "succeeded"
+    },
     "dcccfe72094760febe0c918b6f2f7560d5543245742795f2307871579b00558c": {
       "external_id": "6b1288dc64a134a793988dd6",
       "metadata": {
