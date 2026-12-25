@@ -15,9 +15,9 @@
     "01_2026-12-28_2135_kryptos",
     "01_2026-12-28_2135_kryptos_story",
     "02_2026-12-29_2125_cicada-3301",
+    "02_2026-12-29_2125_cicada-3301_story",
     "03_2026-12-30_2132_tabbys-star",
-    "05_2026-12-25_2132_codex-gigas",
-    "05_2026-12-25_2132_codex-gigas_story",
+    "03_2026-12-30_2132_tabbys-star_story",
     "06_2026-12-26_2129_rohonc-codex",
     "06_2026-12-26_2129_rohonc-codex_story",
     "07_2026-12-27_2134_book-of-soyga",
@@ -502,6 +502,17 @@
       "status": "scheduled",
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/02_2026-12-29_2125_cicada-3301.mp4?v=3"
     },
+    "02_2026-12-29_2125_cicada-3301_story": {
+      "at": "2026-12-26T00:14+03:30",
+      "audio_v": 1,
+      "cap": "da39a3ee5e6b",
+      "due": "2026-12-29T21:40:00+03:30",
+      "kind": "story",
+      "post_id": "6b2ed61a1190b2fe84bd27c4",
+      "status": "scheduled",
+      "story_v": 2,
+      "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/02_2026-12-29_2125_cicada-3301_story.mp4?v=2"
+    },
     "03_2026-10-13_1353_mh370": {
       "at": "2026-10-12T16:23+03:30",
       "audio_v": 3,
@@ -708,6 +719,17 @@
       "post_id": "6b2d8503bc1a406ff0c1ed49",
       "status": "scheduled",
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/03_2026-12-30_2132_tabbys-star.mp4?v=3"
+    },
+    "03_2026-12-30_2132_tabbys-star_story": {
+      "at": "2026-12-26T00:14+03:30",
+      "audio_v": 1,
+      "cap": "da39a3ee5e6b",
+      "due": "2026-12-30T21:47:00+03:30",
+      "kind": "story",
+      "post_id": "6b2ed61b2b0a871074f74d2d",
+      "status": "scheduled",
+      "story_v": 2,
+      "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/03_2026-12-30_2132_tabbys-star_story.mp4?v=2"
     },
     "04_2026-10-13_2031_dancing-plague-1518": {
       "at": "2026-10-11T19:12+03:30",
@@ -1092,7 +1114,7 @@
       "due": "2026-12-25T21:32:00+03:30",
       "kind": "reel",
       "post_id": "6b2aea01e4cc67a486be93f0",
-      "status": "scheduled",
+      "status": "sent",
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/05_2026-12-25_2132_codex-gigas.mp4?v=3"
     },
     "05_2026-12-25_2132_codex-gigas_story": {
@@ -1102,7 +1124,7 @@
       "due": "2026-12-25T21:47:00+03:30",
       "kind": "story",
       "post_id": "6b2b955ab205fc5c2e325761",
-      "status": "scheduled",
+      "status": "sent",
       "story_v": 2,
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/05_2026-12-25_2132_codex-gigas_story.mp4?v=2"
     },
