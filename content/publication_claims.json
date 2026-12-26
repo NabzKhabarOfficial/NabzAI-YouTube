@@ -1263,6 +1263,16 @@
       },
       "status": "succeeded"
     },
+    "94e059658072c98d8185fdbf4b5e60ba1572c289c629c19f59ece4fb65ef0653": {
+      "external_id": "fvco5F7bgMI",
+      "metadata": {
+        "provider": "youtube",
+        "publish_at": "2026-12-26T19:00:00.000Z",
+        "story_id": "cash-landrum-incident",
+        "video_sha256_24": "d4ff85c28afa8ca0927d4357"
+      },
+      "status": "succeeded"
+    },
     "9593f340f26f26b41d6d8536422c89ebf6fbbf466757df43d7476e0f6b86e619": {
       "external_id": "6b2319019cdc00899a5f6a68",
       "metadata": {
