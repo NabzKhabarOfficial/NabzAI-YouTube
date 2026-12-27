@@ -1350,6 +1350,16 @@
       },
       "status": "succeeded"
     },
+    "a1a72bedd2d94ac599dbd59f32cac8b6e98462201666a8778db72f3619bee94b": {
+      "external_id": "LhvnH5U-oj8",
+      "metadata": {
+        "provider": "youtube",
+        "publish_at": "2026-12-27T19:00:00.000Z",
+        "story_id": "phoenix-lights",
+        "video_sha256_24": "132ecf6fd7ef937a01731d99"
+      },
+      "status": "succeeded"
+    },
     "a1b4d7c2edab80834c484191f569bc9e0cee4d88a989dec4211d41aa6b2c8637": {
       "external_id": "6aedf9a0dac279812edd6980",
       "metadata": {

@@ -1,14 +1,5 @@
 [
   {
-    "date": "2026-10-28",
-    "story": "solway-firth-spaceman",
-    "lang": "en",
-    "status": "ok",
-    "beats_checked": 6,
-    "reason": "",
-    "events": []
-  },
-  {
     "date": "2026-10-29",
     "story": "toynbee-tiles",
     "lang": "en",
@@ -650,6 +641,15 @@
   {
     "date": "2026-12-26",
     "story": "cash-landrum-incident",
+    "lang": "en",
+    "status": "ok",
+    "beats_checked": 6,
+    "reason": "",
+    "events": []
+  },
+  {
+    "date": "2026-12-27",
+    "story": "phoenix-lights",
     "lang": "en",
     "status": "ok",
     "beats_checked": 6,
