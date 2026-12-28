@@ -2124,6 +2124,16 @@
       },
       "status": "succeeded"
     },
+    "ef774f3442d55dbbecc29cab041adf72d7da5dc6574ccad350ceb3f0f1262e3a": {
+      "external_id": "pxXnKCk3J_M",
+      "metadata": {
+        "provider": "youtube",
+        "publish_at": "2026-12-29T19:00:00.000Z",
+        "story_id": "ghost-rockets",
+        "video_sha256_24": "a6fff6e8f232658a2f83de14"
+      },
+      "status": "succeeded"
+    },
     "f082122f6ec02970d1ea0f8e92a6846e2af4a308c3d3f6d5432767cc970f7903": {
       "external_id": "6af72dcdbc4abf9aec257a5d",
       "metadata": {
