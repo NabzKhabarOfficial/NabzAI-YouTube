@@ -1690,6 +1690,16 @@
       },
       "status": "succeeded"
     },
+    "bf534d6b3e0b575c5d32ecd2245736fae0a0ac2ed05e866307db126c0f7a1003": {
+      "external_id": "6b33d2b7ee76f8b08e019917",
+      "metadata": {
+        "due": "2027-01-03T21:27:00+03:30",
+        "kind": "reel",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/07_2027-01-03_2127_viking-labeled-release.mp4?v=3"
+      },
+      "status": "succeeded"
+    },
     "bf53f8e12604b97ba2856010a264586df92a434290578ab9f096c8998736b6ce": {
       "external_id": "6b0fe5bd0a296cf1966c4235",
       "metadata": {
@@ -2151,6 +2161,16 @@
         "publish_at": "2026-12-21T19:00:00.000Z",
         "story_id": "jersey-devil",
         "video_sha256_24": "997a1b433a158089571d08f4"
+      },
+      "status": "succeeded"
+    },
+    "eec2d0d0dbe4f0e289fb55d2b1b0832721114fad33da5a09ef9e2bbb579f189f": {
+      "external_id": "6b33d2b6816c717eb72a5660",
+      "metadata": {
+        "due": "2027-01-02T21:29:00+03:30",
+        "kind": "reel",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/06_2027-01-02_2129_mars-methane.mp4?v=3"
       },
       "status": "succeeded"
     },
