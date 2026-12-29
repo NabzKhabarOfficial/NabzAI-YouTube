@@ -2204,10 +2204,135 @@
           ],
           "audio_v": 3,
           "at": "2026-12-23T00:49+03:30"
+        },
+        "oumuamua": {
+          "voice": "gemini:gemini-3.8-flash-tts:Algenib",
+          "duration": 34.97,
+          "check_words": [
+            "بود",
+            "غیرعادی",
+            "دیده",
+            "بحث",
+            "رقابت"
+          ],
+          "audio_v": 3,
+          "at": "2026-12-29T03:49+03:30"
+        },
+        "fast-radio-bursts": {
+          "voice": "gemini:gemini-3.8-flash-tts:Algenib",
+          "duration": 31.93,
+          "check_words": [
+            "درخشندگی",
+            "توضیح",
+            "توضیح"
+          ],
+          "audio_v": 3,
+          "at": "2026-12-29T03:52+03:30"
+        },
+        "mars-methane": {
+          "voice": "gemini:gemini-3.8-flash-tts:Algenib",
+          "duration": 37.17,
+          "check_words": [
+            "مطرح‌اند",
+            "حساسیت"
+          ],
+          "audio_v": 3,
+          "at": "2026-12-29T03:55+03:30"
+        },
+        "viking-labeled-release": {
+          "voice": "gemini:gemini-3.8-flash-tts:Algenib",
+          "duration": 34.0,
+          "check_words": [
+            "غذایی",
+            "قطعی",
+            "توضیح",
+            "ارائه"
+          ],
+          "audio_v": 3,
+          "at": "2026-12-29T03:58+03:30"
+        }
+      },
+      "done": true,
+      "planned_at": "2026-12-23T00:38+03:30",
+      "zip": "https://github.com/NabzKhabarOfficial/NabzAI-YouTube/releases/tag/week-2026-12-28"
+    },
+    "2027-01-04": {
+      "per_day": 1,
+      "plan": [
+        {
+          "n": 1,
+          "id": "blc1-signal",
+          "date": "2027-01-04",
+          "time": "21:34"
+        },
+        {
+          "n": 2,
+          "id": "dark-matter",
+          "date": "2027-01-05",
+          "time": "21:30"
+        },
+        {
+          "n": 3,
+          "id": "hubble-tension",
+          "date": "2027-01-06",
+          "time": "21:32"
+        },
+        {
+          "n": 4,
+          "id": "roman-concrete",
+          "date": "2027-01-07",
+          "time": "21:31"
+        },
+        {
+          "n": 5,
+          "id": "beaumont-children",
+          "date": "2027-01-08",
+          "time": "21:30"
+        },
+        {
+          "n": 6,
+          "id": "springfield-three",
+          "date": "2027-01-09",
+          "time": "21:34"
+        },
+        {
+          "n": 7,
+          "id": "jamison-family",
+          "date": "2027-01-10",
+          "time": "21:34"
+        }
+      ],
+      "built": {
+        "blc1-signal": {
+          "voice": "gemini:gemini-3.8-flash-tts:Algenib",
+          "duration": 38.57,
+          "check_words": [
+            "آمد",
+            "برک‌ترو",
+            "رانش",
+            "فرکانس",
+            "تحلیل",
+            "تأیید"
+          ],
+          "audio_v": 3,
+          "at": "2026-12-29T04:02+03:30"
+        },
+        "dark-matter": {
+          "voice": "gemini:gemini-3.8-flash-tts:Algenib",
+          "duration": 37.9,
+          "check_words": [
+            "ذره",
+            "مسئله",
+            "ساختار",
+            "توضیح",
+            "حذف"
+          ],
+          "audio_v": 3,
+          "at": "2026-12-29T04:06+03:30"
         }
       },
       "done": false,
-      "planned_at": "2026-12-23T00:38+03:30"
+      "planned_at": "2026-12-29T03:58+03:30"
     }
   },
   "carousels": {
