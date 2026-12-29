@@ -12,8 +12,6 @@
   "fail_streak": 0,
   "films_page": "9e43fe38f018",
   "hosted": [
-    "02_2026-12-29_2125_cicada-3301",
-    "02_2026-12-29_2125_cicada-3301_story",
     "03_2026-12-30_2132_tabbys-star",
     "03_2026-12-30_2132_tabbys-star_story",
     "04_2026-12-31_2130_oumuamua",
@@ -21,7 +19,9 @@
     "05_2027-01-01_2131_fast-radio-bursts",
     "05_2027-01-01_2131_fast-radio-bursts_story",
     "06_2027-01-02_2129_mars-methane",
-    "07_2027-01-03_2127_viking-labeled-release"
+    "06_2027-01-02_2129_mars-methane_story",
+    "07_2027-01-03_2127_viking-labeled-release",
+    "07_2027-01-03_2127_viking-labeled-release_story"
   ],
   "last_fail": "01_2026-11-02_1329_roanoke-colony: RuntimeError: Buffer queue state is unknown; provider reconciliation required before any mutation",
   "org_id": "6aca87101f8562f188533a3e",
@@ -499,7 +499,7 @@
       "due": "2026-12-29T21:25:00+03:30",
       "kind": "reel",
       "post_id": "6b2d85027d6a8c0c2293660c",
-      "status": "scheduled",
+      "status": "sent",
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/02_2026-12-29_2125_cicada-3301.mp4?v=3"
     },
     "02_2026-12-29_2125_cicada-3301_story": {
@@ -509,7 +509,7 @@
       "due": "2026-12-29T21:40:00+03:30",
       "kind": "story",
       "post_id": "6b2ed61a1190b2fe84bd27c4",
-      "status": "scheduled",
+      "status": "sent",
       "story_v": 2,
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/02_2026-12-29_2125_cicada-3301_story.mp4?v=2"
     },
@@ -1390,6 +1390,17 @@
       "status": "scheduled",
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/06_2027-01-02_2129_mars-methane.mp4?v=3"
     },
+    "06_2027-01-02_2129_mars-methane_story": {
+      "at": "2026-12-30T01:23+03:30",
+      "audio_v": 1,
+      "cap": "da39a3ee5e6b",
+      "due": "2027-01-02T21:44:00+03:30",
+      "kind": "story",
+      "post_id": "6b342c5783506ddaddf24592",
+      "status": "scheduled",
+      "story_v": 2,
+      "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/06_2027-01-02_2129_mars-methane_story.mp4?v=2"
+    },
     "07_2026-10-15_1359_amelia-earhart": {
       "at": "2026-10-13T13:54+03:30",
       "audio_v": 3,
@@ -1565,6 +1576,17 @@
       "post_id": "6b33d2b7ee76f8b08e019917",
       "status": "scheduled",
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/07_2027-01-03_2127_viking-labeled-release.mp4?v=3"
+    },
+    "07_2027-01-03_2127_viking-labeled-release_story": {
+      "at": "2026-12-30T01:23+03:30",
+      "audio_v": 1,
+      "cap": "da39a3ee5e6b",
+      "due": "2027-01-03T21:42:00+03:30",
+      "kind": "story",
+      "post_id": "6b342c572a68e87cc68afd21",
+      "status": "scheduled",
+      "story_v": 2,
+      "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/07_2027-01-03_2127_viking-labeled-release_story.mp4?v=2"
     },
     "08_2026-10-15_2233_kaz-ii": {
       "at": "2026-10-13T19:31+03:30",

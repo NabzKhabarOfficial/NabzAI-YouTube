@@ -1580,6 +1580,16 @@
       },
       "status": "succeeded"
     },
+    "b6fc20fe20b573c301da2a5d23160647d408ef4be23f253b5cdcd93c07b249de": {
+      "external_id": "6b342c5783506ddaddf24592",
+      "metadata": {
+        "due": "2027-01-02T21:44:00+03:30",
+        "kind": "story",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/06_2027-01-02_2129_mars-methane_story.mp4?v=2"
+      },
+      "status": "succeeded"
+    },
     "b71016bc3905b92a1d8b407e1538e3109fd9258454a91b041569f05fe21bb93e": {
       "external_id": "6adf7305be236a10f9e0c2cb",
       "metadata": {
@@ -1854,6 +1864,16 @@
         ],
         "kind": "carousel",
         "provider": "buffer"
+      },
+      "status": "succeeded"
+    },
+    "cda860985bc0a4b7cf99f93c10b236c3433a79a1e0a508883243b70fb1194e95": {
+      "external_id": "6b342c572a68e87cc68afd21",
+      "metadata": {
+        "due": "2027-01-03T21:42:00+03:30",
+        "kind": "story",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/07_2027-01-03_2127_viking-labeled-release_story.mp4?v=2"
       },
       "status": "succeeded"
     },
