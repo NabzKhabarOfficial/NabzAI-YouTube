@@ -908,6 +908,16 @@
       },
       "status": "succeeded"
     },
+    "6b739e874be22c1f1c1aa8c8a906b619652bf8df04d07dfb129f7025ccc1ba33": {
+      "external_id": "6b337e4ef01cea63a0ed60c0",
+      "metadata": {
+        "due": "2026-12-31T21:45:00+03:30",
+        "kind": "story",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/04_2026-12-31_2130_oumuamua_story.mp4?v=2"
+      },
+      "status": "succeeded"
+    },
     "6c026fed10b58c7db357b492187084f2b73bc90a08af0cf615e3b7021279e8cc": {
       "external_id": "5h8JIxDCkEU",
       "metadata": {
@@ -1787,6 +1797,16 @@
         "kind": "reel",
         "provider": "buffer",
         "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/12_2026-10-31_1218_percy-fawcett.mp4?v=3"
+      },
+      "status": "succeeded"
+    },
+    "c9a88e486dddb651a0594ef77a812b25245d763b7ff7464c179070f6329be682": {
+      "external_id": "6b337e4f5a6ad1030a399306",
+      "metadata": {
+        "due": "2027-01-01T21:46:00+03:30",
+        "kind": "story",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/05_2027-01-01_2131_fast-radio-bursts_story.mp4?v=2"
       },
       "status": "succeeded"
     },
