@@ -260,6 +260,16 @@
       },
       "status": "succeeded"
     },
+    "240608c60fa055f6807f77d5ce4b752b9fec092a28c70bd3de301bbab85873c3": {
+      "external_id": "6b330150b998d6803b0f19c2",
+      "metadata": {
+        "due": "2026-12-31T21:30:00+03:30",
+        "kind": "reel",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/04_2026-12-31_2130_oumuamua.mp4?v=3"
+      },
+      "status": "succeeded"
+    },
     "252f1620ae81e6f950a4afe876d641f13ed53f6ec6919020be19f86ad33d6d95": {
       "external_id": "6b2b955ab205fc5c2e325761",
       "metadata": {
@@ -1507,6 +1517,16 @@
         "publish_at": "2026-11-24T19:00:00.000Z",
         "story_id": "lord-lucan",
         "video_sha256_24": "1cfa51d33afc2b3038fae7c8"
+      },
+      "status": "succeeded"
+    },
+    "aee62ed95e247689d87454fe127d2427b7feb61151ca82beeefd5de95ca842ff": {
+      "external_id": "6b3301516e771785420074a7",
+      "metadata": {
+        "due": "2027-01-01T21:31:00+03:30",
+        "kind": "reel",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/05_2027-01-01_2131_fast-radio-bursts.mp4?v=3"
       },
       "status": "succeeded"
     },
