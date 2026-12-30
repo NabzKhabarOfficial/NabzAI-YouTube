@@ -1,11 +1,11 @@
 {
-  "duration_seconds": 35.27,
+  "duration_seconds": 32.4,
   "resolution": "1080x1920",
   "video_codec": "h264",
   "audio_codec": "aac",
-  "file_mb": 12.67,
+  "file_mb": 11.57,
   "audio": {
-    "mean_volume": -18.1,
+    "mean_volume": -18.0,
     "max_volume": -0.4
   },
   "image_sources": [
@@ -17,6 +17,6 @@
     "hfspace"
   ],
   "quality_passed": true,
-  "story_id": "ghost-rockets",
+  "story_id": "vela-incident",
   "story_bank": ""
 }

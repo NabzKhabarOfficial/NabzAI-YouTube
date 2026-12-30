@@ -1897,6 +1897,16 @@
       },
       "status": "succeeded"
     },
+    "d2077b1979b4cc88045a2d4bf7824efef36dfd2870bd1515696e17ee706403f3": {
+      "external_id": "RdNO2GXdUhU",
+      "metadata": {
+        "provider": "youtube",
+        "publish_at": "2026-12-30T19:00:00.000Z",
+        "story_id": "vela-incident",
+        "video_sha256_24": "6686654fa04a7c2f0d64a7fa"
+      },
+      "status": "succeeded"
+    },
     "d42a4625b137f17da278d7f66f47fff795d136fc271362f994992cef264cc947": {
       "external_id": "BhvqadIxKZE",
       "metadata": {

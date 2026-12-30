@@ -1,21 +1,5 @@
 [
   {
-    "date": "2026-10-30",
-    "story": "isdal-woman",
-    "lang": "en",
-    "status": "ok",
-    "beats_checked": 6,
-    "reason": "",
-    "events": [
-      {
-        "word": "Isdal",
-        "heard": "who was the Iztil woman, and why had she traveled under so many names?",
-        "score": 0.33,
-        "kept": null
-      }
-    ]
-  },
-  {
     "date": "2026-10-31",
     "story": "babushka-lady",
     "lang": "en",
@@ -650,6 +634,15 @@
   {
     "date": "2026-12-29",
     "story": "ghost-rockets",
+    "lang": "en",
+    "status": "ok",
+    "beats_checked": 6,
+    "reason": "",
+    "events": []
+  },
+  {
+    "date": "2026-12-30",
+    "story": "vela-incident",
     "lang": "en",
     "status": "ok",
     "beats_checked": 6,
