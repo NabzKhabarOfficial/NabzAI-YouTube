@@ -12,8 +12,8 @@
   "fail_streak": 0,
   "films_page": "9e43fe38f018",
   "hosted": [
-    "03_2026-12-30_2132_tabbys-star",
-    "03_2026-12-30_2132_tabbys-star_story",
+    "01_2027-01-04_2134_blc1-signal",
+    "02_2027-01-05_2130_dark-matter",
     "04_2026-12-31_2130_oumuamua",
     "04_2026-12-31_2130_oumuamua_story",
     "05_2027-01-01_2131_fast-radio-bursts",
@@ -274,6 +274,16 @@
       "story_v": 2,
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/01_2026-12-28_2135_kryptos_story.mp4?v=2"
     },
+    "01_2027-01-04_2134_blc1-signal": {
+      "at": "2026-12-31T01:02+03:30",
+      "audio_v": 3,
+      "cap": "e8cc393ee2e5",
+      "due": "2027-01-04T21:34:00+03:30",
+      "kind": "reel",
+      "post_id": "6b3578c96fcef7f14c312321",
+      "status": "scheduled",
+      "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/01_2027-01-04_2134_blc1-signal.mp4?v=3"
+    },
     "02_2026-10-12_2049_flight-19": {
       "at": "2026-10-10T23:22+03:30",
       "cap": "58d64045b536",
@@ -513,6 +523,16 @@
       "story_v": 2,
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/02_2026-12-29_2125_cicada-3301_story.mp4?v=2"
     },
+    "02_2027-01-05_2130_dark-matter": {
+      "at": "2026-12-31T01:02+03:30",
+      "audio_v": 3,
+      "cap": "f9769f33b8bd",
+      "due": "2027-01-05T21:30:00+03:30",
+      "kind": "reel",
+      "post_id": "6b3578caefeef029ca45f7fc",
+      "status": "scheduled",
+      "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/02_2027-01-05_2130_dark-matter.mp4?v=3"
+    },
     "03_2026-10-13_1353_mh370": {
       "at": "2026-10-12T16:23+03:30",
       "audio_v": 3,
@@ -717,7 +737,7 @@
       "due": "2026-12-30T21:32:00+03:30",
       "kind": "reel",
       "post_id": "6b2d8503bc1a406ff0c1ed49",
-      "status": "scheduled",
+      "status": "sent",
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/03_2026-12-30_2132_tabbys-star.mp4?v=3"
     },
     "03_2026-12-30_2132_tabbys-star_story": {
@@ -727,7 +747,7 @@
       "due": "2026-12-30T21:47:00+03:30",
       "kind": "story",
       "post_id": "6b2ed61b2b0a871074f74d2d",
-      "status": "scheduled",
+      "status": "sent",
       "story_v": 2,
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/03_2026-12-30_2132_tabbys-star_story.mp4?v=2"
     },
