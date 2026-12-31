@@ -260,6 +260,16 @@
       },
       "status": "succeeded"
     },
+    "230c78ed20d5f73c154b57b47fd2ecfb10be0b16366004277fa3b676cfc97e86": {
+      "external_id": "6b36c976392b2fb2d35d04c2",
+      "metadata": {
+        "due": "2027-01-04T21:49:00+03:30",
+        "kind": "story",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/01_2027-01-04_2134_blc1-signal_story.mp4?v=2"
+      },
+      "status": "succeeded"
+    },
     "240608c60fa055f6807f77d5ce4b752b9fec092a28c70bd3de301bbab85873c3": {
       "external_id": "6b330150b998d6803b0f19c2",
       "metadata": {
@@ -2335,6 +2345,16 @@
         "publish_at": "2026-11-19T19:00:00.000Z",
         "story_id": "lost-army-of-cambyses",
         "video_sha256_24": "4d740fc7eac4c771051a8285"
+      },
+      "status": "succeeded"
+    },
+    "f5e89a1e4539c3147cd274a1a9a40cd69bbb23486bffd6ab1f8a55419bd78320": {
+      "external_id": "6b36c9777dc5efb273e462f2",
+      "metadata": {
+        "due": "2027-01-05T21:45:00+03:30",
+        "kind": "story",
+        "provider": "buffer",
+        "video_url": "https://nabzkhabarofficial.github.io/nabz-reels/v/02_2027-01-05_2130_dark-matter_story.mp4?v=2"
       },
       "status": "succeeded"
     },

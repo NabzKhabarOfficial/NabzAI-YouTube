@@ -13,9 +13,9 @@
   "films_page": "9e43fe38f018",
   "hosted": [
     "01_2027-01-04_2134_blc1-signal",
+    "01_2027-01-04_2134_blc1-signal_story",
     "02_2027-01-05_2130_dark-matter",
-    "04_2026-12-31_2130_oumuamua",
-    "04_2026-12-31_2130_oumuamua_story",
+    "02_2027-01-05_2130_dark-matter_story",
     "05_2027-01-01_2131_fast-radio-bursts",
     "05_2027-01-01_2131_fast-radio-bursts_story",
     "06_2027-01-02_2129_mars-methane",
@@ -284,6 +284,17 @@
       "status": "scheduled",
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/01_2027-01-04_2134_blc1-signal.mp4?v=3"
     },
+    "01_2027-01-04_2134_blc1-signal_story": {
+      "at": "2027-01-01T00:58+03:30",
+      "audio_v": 1,
+      "cap": "da39a3ee5e6b",
+      "due": "2027-01-04T21:49:00+03:30",
+      "kind": "story",
+      "post_id": "6b36c976392b2fb2d35d04c2",
+      "status": "scheduled",
+      "story_v": 2,
+      "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/01_2027-01-04_2134_blc1-signal_story.mp4?v=2"
+    },
     "02_2026-10-12_2049_flight-19": {
       "at": "2026-10-10T23:22+03:30",
       "cap": "58d64045b536",
@@ -532,6 +543,17 @@
       "post_id": "6b3578caefeef029ca45f7fc",
       "status": "scheduled",
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/02_2027-01-05_2130_dark-matter.mp4?v=3"
+    },
+    "02_2027-01-05_2130_dark-matter_story": {
+      "at": "2027-01-01T00:58+03:30",
+      "audio_v": 1,
+      "cap": "da39a3ee5e6b",
+      "due": "2027-01-05T21:45:00+03:30",
+      "kind": "story",
+      "post_id": "6b36c9777dc5efb273e462f2",
+      "status": "scheduled",
+      "story_v": 2,
+      "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/02_2027-01-05_2130_dark-matter_story.mp4?v=2"
     },
     "03_2026-10-13_1353_mh370": {
       "at": "2026-10-12T16:23+03:30",
@@ -989,7 +1011,7 @@
       "due": "2026-12-31T21:30:00+03:30",
       "kind": "reel",
       "post_id": "6b330150b998d6803b0f19c2",
-      "status": "scheduled",
+      "status": "sent",
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/04_2026-12-31_2130_oumuamua.mp4?v=3"
     },
     "04_2026-12-31_2130_oumuamua_story": {
@@ -999,7 +1021,7 @@
       "due": "2026-12-31T21:45:00+03:30",
       "kind": "story",
       "post_id": "6b337e4ef01cea63a0ed60c0",
-      "status": "scheduled",
+      "status": "sent",
       "story_v": 2,
       "url": "https://nabzkhabarofficial.github.io/nabz-reels/v/04_2026-12-31_2130_oumuamua_story.mp4?v=2"
     },
