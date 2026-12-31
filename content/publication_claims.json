@@ -2204,6 +2204,16 @@
       },
       "status": "succeeded"
     },
+    "ebdfcb4daa27bb5971d720febdda82e74b6f827d0650f89c125298c2823b581a": {
+      "external_id": "Rwig7YrrtIE",
+      "metadata": {
+        "provider": "youtube",
+        "publish_at": "2026-12-31T19:00:00.000Z",
+        "story_id": "oakville-blobs",
+        "video_sha256_24": "98037194f8182afa0e8e275c"
+      },
+      "status": "succeeded"
+    },
     "ee403757b97616b935f5c867a3675f54f2252742386119c72853c9bbf8d412c9": {
       "external_id": "QBk8DVF_3bU",
       "metadata": {

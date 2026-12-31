@@ -1,14 +1,5 @@
 [
   {
-    "date": "2026-10-31",
-    "story": "babushka-lady",
-    "lang": "en",
-    "status": "ok",
-    "beats_checked": 6,
-    "reason": "",
-    "events": []
-  },
-  {
     "date": "2026-11-01",
     "story": "princes-in-the-tower",
     "lang": "en",
@@ -643,6 +634,15 @@
   {
     "date": "2026-12-30",
     "story": "vela-incident",
+    "lang": "en",
+    "status": "ok",
+    "beats_checked": 6,
+    "reason": "",
+    "events": []
+  },
+  {
+    "date": "2026-12-31",
+    "story": "oakville-blobs",
     "lang": "en",
     "status": "ok",
     "beats_checked": 6,

@@ -1,22 +1,22 @@
 {
-  "duration_seconds": 32.4,
+  "duration_seconds": 34.13,
   "resolution": "1080x1920",
   "video_codec": "h264",
   "audio_codec": "aac",
-  "file_mb": 11.57,
+  "file_mb": 15.03,
   "audio": {
-    "mean_volume": -18.0,
-    "max_volume": -0.4
+    "mean_volume": -18.1,
+    "max_volume": -0.3
   },
   "image_sources": [
-    "hfspace",
-    "hfspace",
-    "hfspace",
-    "hfspace",
-    "hfspace",
-    "hfspace"
+    "cloudflare",
+    "cloudflare",
+    "cloudflare",
+    "cloudflare",
+    "cloudflare",
+    "cloudflare"
   ],
   "quality_passed": true,
-  "story_id": "vela-incident",
+  "story_id": "oakville-blobs",
   "story_bank": ""
 }
