@@ -2214,6 +2214,16 @@
       },
       "status": "succeeded"
     },
+    "eb34005035de99e28bbe5cd3c28cf60f57921c4d78bc64b7f27188b9e9a088ec": {
+      "external_id": "3OCLyOX02m0",
+      "metadata": {
+        "provider": "youtube",
+        "publish_at": "2027-01-01T19:00:00.000Z",
+        "story_id": "bermuda-triangle",
+        "video_sha256_24": "2a8960dc93db566b97a21962"
+      },
+      "status": "succeeded"
+    },
     "ebdfcb4daa27bb5971d720febdda82e74b6f827d0650f89c125298c2823b581a": {
       "external_id": "Rwig7YrrtIE",
       "metadata": {
