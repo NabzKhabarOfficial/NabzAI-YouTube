@@ -1,10 +1,10 @@
-# Review: The Bermuda Triangle
+# Review: The Dragon’s Triangle
 
 | Check | Result |
 |---|---|
-| duration 20-40s | OK (32.5s) |
+| duration 20-40s | OK (31.8s) |
 | vertical 1080x1920 | OK (1080x1920) |
-| audio not too quiet | OK (-18.1 dB) |
+| audio not too quiet | OK (-18.0 dB) |
 | no clipping | OK (-0.4 dB) |
 
 Images: hfspace, hfspace, hfspace, hfspace, hfspace, hfspace

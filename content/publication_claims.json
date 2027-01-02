@@ -143,6 +143,16 @@
       },
       "status": "succeeded"
     },
+    "1426d1b3434869eda9c8a61846b954b1525203d9290656297defb4ae4303b569": {
+      "external_id": "hVyDk1jDxkU",
+      "metadata": {
+        "provider": "youtube",
+        "publish_at": "2027-01-02T19:00:00.000Z",
+        "story_id": "dragon-triangle",
+        "video_sha256_24": "0d04b3bc07f9bf0f3f0ada44"
+      },
+      "status": "succeeded"
+    },
     "1767fad0ec21cc1d991ad3c9451a858e83b849f768fafff08d262431ac730fb8": {
       "external_id": "6b2be9d88932fa95e7f5f01a",
       "metadata": {

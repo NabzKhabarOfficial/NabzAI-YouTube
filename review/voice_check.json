@@ -1,14 +1,5 @@
 [
   {
-    "date": "2026-11-02",
-    "story": "nazca-lines",
-    "lang": "en",
-    "status": "ok",
-    "beats_checked": 6,
-    "reason": "",
-    "events": []
-  },
-  {
     "date": "2026-11-03",
     "story": "gobekli-tepe",
     "lang": "en",
@@ -643,6 +634,15 @@
   {
     "date": "2027-01-01",
     "story": "bermuda-triangle",
+    "lang": "en",
+    "status": "ok",
+    "beats_checked": 6,
+    "reason": "",
+    "events": []
+  },
+  {
+    "date": "2027-01-02",
+    "story": "dragon-triangle",
     "lang": "en",
     "status": "ok",
     "beats_checked": 6,
